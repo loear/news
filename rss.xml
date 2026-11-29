@@ -4,504 +4,377 @@
         <title>全球实时新闻资讯</title>
         <link>https://loear.github.io/news/</link>
         <description>全球实时新闻资讯</description>
-        <lastBuildDate>Sun, 29 Nov 2026 17:40:54 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 23:58:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>sina news feed generator</generator>
         <language>zh-CN</language>
         <atom:link href="https://loear.github.io/news/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[【部分日本民众举行集会 反对高市政府修宪扩军】11月28日至29日，部分日本民众在神奈川县横滨市等地举行集会，反对日本政府修改和平宪法、推动修订“安保三文件”、为“无核三原则”设置例外，以及增加防卫费开支等一系列再军事化动向。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamvpu8246204.d.html</link>
-            <guid>5245902</guid>
-            <pubDate>Sun, 29 Nov 2026 17:34:05 GMT</pubDate>
+            <title><![CDATA[【OPEC+关键会议未取得突破 推迟就产量配额和产能争议做出决定】 由于伊朗战争扰乱石油供应，OPEC+周日会议推迟就两大难题做出决定，不仅未能明确石油产量配额，还将成员国之间关于产能的长期争议推迟至明年解决。OPEC+在声明中表示，将于明年3月完成对成员国产能的评估，并根据评估结果，于6月或视市场情况提前“就所需产量水平作出决定”。在周日举行线上会议之前，沙特及其伙伴原本计划确定2027年的新产量基准。作为OPEC+的重要成员，伊拉克今年早些时候曾一度威胁退出该联盟。此前伊拉克不认可OPEC+委托进行的一项石油产能评估，坚称自身有能力生产更多石油。“这次会议本来可能是OPEC+多年来的一次重头戏，最终却决定暂不作出决定，”Rystad Energy地缘政治分析主管Jorge Leon表示。“该联盟只是争取了时间，却没有解决问题。”]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3343101.d.html</link>
+            <guid>5246531</guid>
+            <pubDate>Sun, 29 Nov 2026 23:57:01 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamvpu3794935.d.html</link>
-            <guid>5245900</guid>
-            <pubDate>Sun, 29 Nov 2026 17:26:33 GMT</pubDate>
+            <title><![CDATA[【针对“有一家前沿AI实验室攻破了RSA-2048”的传闻，马斯克在X上回复称：从好几个人那里听说过这件事】当地时间11月29日，埃隆·马斯克在社交平台X上回复了一篇讨论“某家前沿AI实验室可能已攻破2048位RSA加密”的帖子，表示自己“从好几个人那里听说过这件事”（I've heard this from a few people）。
+
+目前没有任何公开证据或官方演示能证明RSA-2048已被攻破，这一传闻仍处于高度未证实的猜测阶段。
+
+自2026年11月中旬起，社交媒体上便流传着前沿AI实验室（如OpenAI或Anthropic）在密码学领域取得突破的传闻。著名计算机科学家斯科特·阿伦森（Scott Aaronson）此前也曾公开表示，他从多个渠道听说相关实验室可能掌握了在多项式时间内进行大整数因式分解的算法。
+
+根据 FourWeekMBA 的核查报告，截至目前，AI辅助大数分解的公开最高纪录仅为896位，距离2048位仍相差1,152位（计算复杂度呈指数级差距）。此前Google DeepMind与Anthropic公布的相关密码学研究成果，也仅涉及传统的1024位RSA弱点或特定实验场景，均未触及现代生产环境中广泛部署的RSA-2048。
+
+多位密码学专家对传闻持怀疑态度。据 CoinDesk 报道，麻省理工学院教授维诺德·瓦昆塔纳坦（Vinod Vaikuntanathan）等专家直言部分网传说法“完全错误”，同时一批顶尖密码学家已组建评估小组，密切追踪AI在密码分析领域的实际进展。
+
+RSA-2048是目前支撑互联网HTTPS协议、网上银行、软件数字签名及加密通信的核心底层算法之一。如果AI真能在经典计算机上低成本破解该算法，将意味着现有公钥加密体系面临失效风险。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0118982.d.html</link>
+            <guid>5246524</guid>
+            <pubDate>Sun, 29 Nov 2026 23:55:44 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【厦门航空开通至埃塞俄比亚航线】由厦门航空执飞的MF807航班28日自厦门高崎国际机场起飞，于29日凌晨降落在埃塞俄比亚首都亚的斯亚贝巴。这是厦航开辟的首条非洲航线，架起联通中非的“空中丝路”新通道。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamrhc0346234.d.html</link>
-            <guid>5245898</guid>
-            <pubDate>Sun, 29 Nov 2026 17:16:03 GMT</pubDate>
+            <title><![CDATA[日本10月份零售额环比增长1.8%，预估为1.0%。日本10月份零售额同比增长3.6%，预估为2.7%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0116256.d.html</link>
+            <guid>5246498</guid>
+            <pubDate>Sun, 29 Nov 2026 23:50:43 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[西班牙选举：内政部初步数据显示，截至下午6点，选民投票率为67.7%，而2023年为53.1%。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamrhc0340206.d.html</link>
-            <guid>5245897</guid>
-            <pubDate>Sun, 29 Nov 2026 17:02:27 GMT</pubDate>
+            <title><![CDATA[日本10月份工业产值环比-1.6%，预估为2.1%。日本10月份工业产值同比-1.1%，预估2.7%。]]></title>
+            <guid>5246497</guid>
+            <pubDate>Sun, 29 Nov 2026 23:50:28 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[SpaceX就《华盛顿邮报》报道回应：我们几周前就告知《华盛顿邮报》，他们的报道不实。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamrfz3563168.d.html</link>
-            <guid>5245896</guid>
-            <pubDate>Sun, 29 Nov 2026 17:00:26 GMT</pubDate>
+            <title><![CDATA[针对“有一家前沿AI实验室攻破了RSA-2048”的传闻，马斯克在X上回复称，其从好几个人那里听说过这件事，但并未提供更多细节。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0115907.d.html</link>
+            <guid>5246495</guid>
+            <pubDate>Sun, 29 Nov 2026 23:50:09 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[SpaceX就《华盛顿邮报》报道回应：我们内部和五角大楼均无证据表明星链被伊朗军方使用。因为此事从未发生。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamrhc0339589.d.html</link>
-            <guid>5245895</guid>
-            <pubDate>Sun, 29 Nov 2026 17:00:22 GMT</pubDate>
+            <title><![CDATA[本周逆回购到期总规模12940亿元，其中包括7940亿元隔夜逆回购和5000亿元7天期逆回购。周四并有1000亿元1个月期国库现金定存到期。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0113704.d.html</link>
+            <guid>5246471</guid>
+            <pubDate>Sun, 29 Nov 2026 23:45:50 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[SpaceX就《华盛顿邮报》报道伊朗在对美军袭击中使用星链一事表示：这篇“报道”纯属虚假。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamrfw8364740.d.html</link>
-            <guid>5245894</guid>
-            <pubDate>Sun, 29 Nov 2026 16:59:17 GMT</pubDate>
+            <title><![CDATA[【证券时报头版头条：资本市场稳市有支撑，改革有后劲】近日召开的国务院常务会议，研究持续深化资本市场投融资综合改革工作。稳市场稳预期，正从金融监管部门的政策举措，上升为国家层面的部署安排。资本市场一头连着企业融资、产业升级，一头连着居民资产、财产性收入。企业能不能顺畅直接融资，科技创新、先进制造能不能获得持续的资金支持，要看市场对未来作出怎样的判断；居民敢不敢配置权益资产，同样系于这份判断。在经济回升向好的关键阶段，稳住股市，就是稳住预期。预期看不见摸不着，却实实在在决定着资金敢不敢投、居民敢不敢配。稳市既要稳住当下，更要谋及长远。会议对完善保险、企业年金、社保基金等中长期资金入市支持引导政策作出部署，着眼点不仅是入市比例，更是入市之后能否留得住、用得好。 这也意味着，稳市不能只着眼于国内市场，还要内外统筹，密切关注国际经济金融形势变化，强化跨境跨市场跨行业风险监测应对，动态完善政策工具箱。外部变量的干扰，终究乱不了内在的发展逻辑，经济增长有确定性，产业升级有方向，政策应对有余地，市场中长期向好的大势不会改变。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0113409.d.html</link>
+            <guid>5246465</guid>
+            <pubDate>Sun, 29 Nov 2026 23:45:26 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[波兰外长：俄罗斯外交的传统是索要1000%，寄希望对方给你50%。我目前的判断是，普京仍然希望在这个冬天打垮乌克兰人。或许只有在他无法打垮他们的时候，他才准备认真谈判，因为他现在提出的要求荒谬且不切实际。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamrfw3911651.d.html</link>
-            <guid>5245893</guid>
-            <pubDate>Sun, 29 Nov 2026 16:49:34 GMT</pubDate>
+            <title><![CDATA[【李家超祝贺神23载人飞行任务取得圆满成功】香港特区行政长官李家超今日（30日）代表香港特区热烈祝贺国家神舟二十三号载人飞行任务取得圆满成功，香港特区首名载荷专家黎家盈已随乘组返回地球。他衷心感谢国家对香港参与航天任务的大力支持和信任。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3334346.d.html</link>
+            <guid>5246449</guid>
+            <pubDate>Sun, 29 Nov 2026 23:41:23 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【沙特联军发言人警告胡塞武装：亚丁是不可触碰的红线】目前胡塞武装距离亚丁60公里。沙特领导的多国联军发言人表示，如果胡塞武装攻击临时首都亚丁，将犯下大错，因为亚丁在2015年是红线。马里布曾是联军的红线，亚丁现在仍是红线。他声称将不惜一切代价支持也门政府。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamrfz3545966.d.html</link>
-            <guid>5245892</guid>
-            <pubDate>Sun, 29 Nov 2026 16:22:19 GMT</pubDate>
+            <title><![CDATA[【经济日报金观平：中国经济优势正被重新定义】过去谈起中国经济，人们习惯搬出一组关键词：人口多、成本低、门类全、规模大。这些优势实实在在，支撑中国一路成长为世界第二大经济体。但如今，中国经济优势的内涵已经发生了变化。从“成本优势”走向“创新优势”。以科技创新为核心驱动力的新质生产力，正在成为中国经济最鲜明的竞争力。从“规模优势”走向“体系优势”。我国是全世界唯一拥有联合国产业分类中全部工业门类的国家。从“市场体量”走向“内需纵深”。大国经济最独特的优势，是内部循环足够深，回旋空间足够大。说到底，中国经济的优势从来不是一成不变的静态标签。如果仍拿旧尺子来量新变化，只盯着低成本优势还剩多少、只看传统动能强不强、只以增速高低论英雄，那么转型期的阵痛便容易被放大为所谓“优势不再、动力衰减”。我们从不回避当前面临的困难挑战。新旧动能转换不可能一蹴而就，传统增长模式的惯性依然存在。供强需弱矛盾依然突出，房地产市场仍在调整。部分传统制造企业订单减少、利润收窄，人才和资金两头吃紧。这些困难，直接投射到了人们的“体感”上。这些体感“温差”，正是政策发力的落点。中国经济的优势在动态升级，但优势再深、韧性再强，最终都要落到千家万户的就业、收入和预期上。越是在新旧动能转换吃劲时，越要坚持高质量发展方向，把稳就业、稳企业、稳市场、稳预期更好结合起来，让宏观经济的向新向优与微观感受同频共振，充分激发全社会内生动力和创新活力，推动中国经济在爬坡过坎中走得更稳、更实、更远。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3333774.d.html</link>
+            <guid>5246443</guid>
+            <pubDate>Sun, 29 Nov 2026 23:40:31 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[伊朗外长：谈判没有取得新进展，伊朗提出的为期两天的方案仍然有效。德黑兰的许多要求此前已获同意，其中一些还带有美国总统特朗普的签字。美国正在制造一种氛围，使得任何地方发生任何事件都会立即被归咎于伊朗。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamrhc0316314.d.html</link>
-            <guid>5245891</guid>
-            <pubDate>Sun, 29 Nov 2026 16:07:34 GMT</pubDate>
+            <title><![CDATA[【航天员齐尚·阿里：星辰之路 因友谊而明亮】11月30日，神舟二十三号载人飞船返回舱在东风着陆场着陆。巴基斯坦航天员齐尚·阿里已经出舱。齐尚·阿里说，星辰之路，因友谊而明亮。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3331826.d.html</link>
+            <guid>5246436</guid>
+            <pubDate>Sun, 29 Nov 2026 23:37:03 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[SpaceX：已确认“天鹅座XL”（Cygnus XL）飞船成功分离；该飞船预计将于美国东部时间12月1日凌晨2点35分抵达国际空间站，准备进行机械臂捕获。]]></title>
-            <guid>5245890</guid>
-            <pubDate>Sun, 29 Nov 2026 16:07:09 GMT</pubDate>
+            <title><![CDATA[【委内瑞拉民众对特朗普的“后马杜罗时代”策略日渐失望】一项最新民调显示，在美军推翻委内瑞拉总统尼古拉斯·马杜罗近一年后，委内瑞拉民众对华盛顿支持的过渡进程愈发失去耐心。这一进程几乎未能缓解他们的经济压力，也没有给出选举产生民主政府的明确时间表。美国民调机构Gold Glove Consulting的调查发现，52%的委内瑞拉人不赞同特朗普政府对委内瑞拉采取的政策。约63%的受访者对特朗普持负面看法，高于美军在加拉加斯的闪电突袭行动后的49%。该民调显示，即便在反对派支持者中，对特朗普持正面看法的比例也从83%降至52%。这项民调于11月8日至14日期间在委内瑞拉全国开展，基于约1,000次面对面访谈完成。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3331003.d.html</link>
+            <guid>5246427</guid>
+            <pubDate>Sun, 29 Nov 2026 23:35:22 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[伊朗外长：卡塔尔和巴基斯坦不断在我们与美方之间传递有关我方计划的想法，目前尚未进入启动实施阶段。]]></title>
-            <guid>5245881</guid>
-            <pubDate>Sun, 29 Nov 2026 16:00:29 GMT</pubDate>
+            <title><![CDATA[西部证券给予中国卫星买进的初始评级。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3329373.d.html</link>
+            <guid>5246410</guid>
+            <pubDate>Sun, 29 Nov 2026 23:32:25 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【伊朗外长指美国策划抹黑行动】伊朗外长阿拉格齐周日指责美国策划了一场损害德黑兰声誉的行动。此前，波斯尼亚和黑塞哥维那以涉嫌间谍活动为由驱逐了三名伊朗外交官和另一名伊朗公民。阿拉格齐表示，华盛顿制造了一种氛围，使得世界上任何地方发生事件时伊朗都会被指责，并称这是一场蓄意损害该国国际地位的行动。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfw8340924.d.html</link>
-            <guid>5245880</guid>
-            <pubDate>Sun, 29 Nov 2026 15:58:31 GMT</pubDate>
+            <title><![CDATA[【白鸽在线与一家金融行业数字化服务企业签订战略合作协议】白鸽在线(02672)发布公告，近日，本公司与一家专注于金融行业数字化服务的国家高新技术企业(该合作方)签订战略合作协议(该协议)，双方同意建立战略合作伙伴关系，合作期限为三年。该合作方深耕金融机构客户服务领域，服务范围涵盖证券、银行、基金等各类持牌金融机构，并已建立较为广泛的金融机构客户及服务网络。双方初步预计，自该协议生效之日起三年内，该合作方拟向本集团采购MaaS服务与风控相关AI应用，意向采购规模合计约为人民币3.2亿元。上述金额仅为双方基于当前市场情况与合作预期作出的初步估计，用于体现双方的合作意愿与战略目标，不构成该合作方对本集团负有的任何采购义务、最低采购量承诺或付款义务。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3329056.d.html</link>
+            <guid>5246406</guid>
+            <pubDate>Sun, 29 Nov 2026 23:31:52 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[伊朗外长：伊朗的两天方案仍在讨论中，该方案平衡兼顾，涵盖了我们的诉求与预期。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfz3535926.d.html</link>
-            <guid>5245877</guid>
-            <pubDate>Sun, 29 Nov 2026 15:56:48 GMT</pubDate>
+            <title><![CDATA[【亚盛医药：利沙托克拉治疗AML患者的全球注册III期临床研究完成方案计划的全部患者入组】亚盛医药(06855)发布公告，本公司原创1类新药Bcl-2抑制剂利沙托克拉(研发代号：APG-2575)联合阿扎胞苷治疗老年或不适合接受标准诱导化疗的初治的急性髓系白血病(AML)患者的全球注册III期研究GLORA-3，近日已完成方案计划的全部患者入组。这是利沙托克拉全球临床开发进程中的重要里程碑。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3328595.d.html</link>
+            <guid>5246399</guid>
+            <pubDate>Sun, 29 Nov 2026 23:30:54 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特：通货膨胀已经大幅下降。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfz3534819.d.html</link>
-            <guid>5245874</guid>
-            <pubDate>Sun, 29 Nov 2026 15:53:28 GMT</pubDate>
+            <title><![CDATA[巴基斯坦航天员穆罕默德·齐尚·阿里安全顺利出舱。他用中文感谢中国：我的心留在天宫了。（中国新闻社）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0104870.d.html</link>
+            <guid>5246395</guid>
+            <pubDate>Sun, 29 Nov 2026 23:30:28 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特：经济数据中的“党派模式”值得调查。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfw3889949.d.html</link>
-            <guid>5245873</guid>
-            <pubDate>Sun, 29 Nov 2026 15:51:39 GMT</pubDate>
+            <title><![CDATA[【新型浮动费率基金达200只 首批产品业绩首尾相差超100个百分点】Wind数据显示，截至2026年11月29日，全市场新型浮动费率基金数量已达200只，合计规模达到1285亿元，相当于首批产品募集规模259亿元的近5倍。在新型浮动费率基金持续扩容的同时，首批26只产品均已运作满一年，投资业绩呈现明显分化。整体来看，Wind数据显示，截至11月27日，首批26只新型浮动费率基金成立以来的平均收益率为7.88%，收益率中位数为2.99%，其中15只基金取得正收益，11只基金出现亏损。具体来看，信澳优势行业A、华商致远回报A表现居前，成立以来的收益率分别达到75.19%、67.87%，与此同时，有5只基金成立以来亏损超过10%，其中有产品亏损26.84%，首尾产品的收益率相差102.03个百分点。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3327974.d.html</link>
+            <guid>5246390</guid>
+            <pubDate>Sun, 29 Nov 2026 23:29:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[欧佩克+将继续磋商以决定产量水平。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrhc0309390.d.html</link>
-            <guid>5245870</guid>
-            <pubDate>Sun, 29 Nov 2026 15:48:49 GMT</pubDate>
+            <title><![CDATA[【沙特领导的联军：袭击也门萨那、萨达和阿姆兰的胡塞武装目标】沙特领导的也门联军发言人在X平台发帖称，联军摧毁了萨那、萨达和阿姆兰省的16个军事目标。此次行动是对胡塞武装企图袭击沙特西部地区的回应。联军在萨达摧毁了一个胡塞武装领导人的指挥中心，这些领导人参与了针对平民和民用设施的袭击。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq3664751.d.html</link>
+            <guid>5246387</guid>
+            <pubDate>Sun, 29 Nov 2026 23:26:52 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[欧佩克+ 全体声明未列出自2027年1月起适用的任何石油产量配额。]]></title>
-            <guid>5245869</guid>
-            <pubDate>Sun, 29 Nov 2026 15:48:40 GMT</pubDate>
+            <title><![CDATA[【超强厄尔尼诺来袭 全球多地面临气候与经济双重考验】正在增强的厄尔尼诺现象持续影响全球气候。从南美洲的暴雨洪涝，到中美洲的干旱风险，全球多地出现截然不同的极端天气。世界气象组织近期发布报告指出，厄尔尼诺事件自8月以来持续增强，预计将在12月达到有记录以来最强水平，影响将持续至2027年。农业生产、粮食供应、能源保障和国际航运均面临新的不确定性。（央视新闻）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0103150.d.html</link>
+            <guid>5246379</guid>
+            <pubDate>Sun, 29 Nov 2026 23:25:38 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特：Anthropic和OpenAI在利润方面“确实在大把赚钱”。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfz3532625.d.html</link>
-            <guid>5245867</guid>
-            <pubDate>Sun, 29 Nov 2026 15:47:51 GMT</pubDate>
+            <title><![CDATA[【今年公募FOF业绩悬殊已达67个百分点】Wind数据显示，截至11月29日，今年公募FOF业绩悬殊已达67个百分点。表现最优的FOF产品年内收益率达17.39%，而垫底产品年内亏损高达50.15%，还有不少原本应该实现稳健收益的公募FOF亏损也都超过25%。有业内人士表示，部分FOF大幅亏损的核心原因并非市场单边走弱，而是很多FOF扮演了主动偏股型基金的角色，放弃大类资产配置、风控分散的契约初心，照搬权益基金的打法，导致产品风险收益特征逐步异化。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0102821.d.html</link>
+            <guid>5246373</guid>
+            <pubDate>Sun, 29 Nov 2026 23:24:59 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特：英伟达董事会认定黄仁勋对赢得人工智能竞争至关重要。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrhc0308568.d.html</link>
-            <guid>5245866</guid>
-            <pubDate>Sun, 29 Nov 2026 15:46:52 GMT</pubDate>
+            <title><![CDATA[【西班牙保守派宣布赢得大选】西班牙人民党在X平台发帖宣布赢得大选。帖文称：“人民党将赢得选举，阿尔贝托·努涅斯· 费霍将出任西班牙首相。”]]></title>
+            <guid>5246351</guid>
+            <pubDate>Sun, 29 Nov 2026 23:21:30 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【乌方称打击俄军多处后勤设施和化工厂】乌克兰武装部队总参谋部29日下午在社交媒体发文称，28日晚至29日凌晨，乌国防军打击了位于顿涅茨克地区、卢甘斯克地区以及俄罗斯布良斯克州的俄军后勤设施。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrhc0308522.d.html</link>
-            <guid>5245865</guid>
-            <pubDate>Sun, 29 Nov 2026 15:46:42 GMT</pubDate>
+            <title><![CDATA[除了头版内容，今天《人民日报》涉及财经的主要内容还包括：
+1、刘国中在山东调研时强调 扎实做好冬季农业生产工作；
+2、八大重点任务之七：坚持民生为大，努力为人民群众多办实事 更多资金资源投资于人（经济新方位·八大重点任务看落实）；
+3、《服务贸易发展“十五五”规划》印发 首次专段提出发展人工智能服务贸易新业态；
+4、第二十一届中国经济论坛在广州举行；
+5、以开放、创新、合作书写亚太共同体建设新篇章（高质量发展故事汇·第25期）；
+6、《国际科技创新中心指数2026》发布 北京首次跃升全球第二，19个中国城市进入全球前百行列；
+7、全球头部企业密集动作，量子计算进入关键跨越期 从实验室到产业化，量子计算离我们还有多远（国际科技前沿）；
+8、服务业需要什么样的金融创新（财经观）；
+9、因地制宜，写好科技金融文章（财经深一度）——来自三大国际科技创新中心的探索。]]></title>
+            <guid>5246349</guid>
+            <pubDate>Sun, 29 Nov 2026 23:21:23 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[欧佩克+：产能审查期限延长至2027年3月底。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfw8336091.d.html</link>
-            <guid>5245862</guid>
-            <pubDate>Sun, 29 Nov 2026 15:45:30 GMT</pubDate>
+            <title><![CDATA[【网络安全上市公司密集布局商业航天赛道】又一家网络安全行业上市公司布局商业航天安全赛道。近期，网络安全上市公司奇安信科技集团股份有限公司与北京恒舟驭远航天科技有限公司签署战略合作协议。双方将围绕火箭研制全流程共建信息安全防线。事实上，今年以来，已有多家网络安全上市公司推进相关布局。例如，远江盛邦安全科技集团股份有限公司、中电科网络安全科技股份有限公司、天融信科技集团股份有限公司陆续披露在商业航天安全、卫星互联网安全、星间星地安全等领域的布局进展。（证券日报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0097337.d.html</link>
+            <guid>5246337</guid>
+            <pubDate>Sun, 29 Nov 2026 23:17:05 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特：英伟达在人工智能芯片领域处于领先地位，其国家安全状况值得关注。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrhc0307729.d.html</link>
-            <guid>5245861</guid>
-            <pubDate>Sun, 29 Nov 2026 15:45:21 GMT</pubDate>
+            <title><![CDATA[【高分红导向获认可 公募REITs近一年收益分配近130亿元】在高分红导向下，公募REITs近一年分红总额已接近130亿元。近期，多只REITs分红，部分产品年内已分红4次。部分业内人士认为，强制分红机制是REITs现金流回报的基础，持续兑现的收益彰显出底层资产的运营成色，但板块基本面分化、二级市场调整等因素不容忽视，投资者不宜简单将高分红等同于稳收益，仍需立足长久期视角甄别资产质量。（上海证券报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3320492.d.html</link>
+            <guid>5246336</guid>
+            <pubDate>Sun, 29 Nov 2026 23:16:30 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特表示，美国总统特朗普知情，并向英伟达董事会传达了相关事实。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfz3530602.d.html</link>
-            <guid>5245859</guid>
-            <pubDate>Sun, 29 Nov 2026 15:44:05 GMT</pubDate>
+            <title><![CDATA[【神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成】11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。 （新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3320221.d.html</link>
+            <guid>5246335</guid>
+            <pubDate>Sun, 29 Nov 2026 23:16:11 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特表示，一年半前美国商务部长卢特尼克发现了一些需要司法部调查的事情。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfw3886244.d.html</link>
-            <guid>5245858</guid>
-            <pubDate>Sun, 29 Nov 2026 15:43:35 GMT</pubDate>
+            <title><![CDATA[【韩华集团正洽谈出售先进材料业务部门】据《首尔经济日报》援引投资银行业界不具名人士的消息，韩华集团正与国内外多家大型私募股权公司进行谈判，拟出售旗下韩华先进材料的控股权。据悉，该业务部门的估值约为2万亿韩元出头；瑞银集团（UBS）正为此次潜在出售提供咨询服务。目前，韩华解决方案持有该公司52.76%的股份，而包括Glenwood Credit和贝恩资本在内的财务投资者则持有剩余的47.24%股份。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq8106219.d.html</link>
+            <guid>5246331</guid>
+            <pubDate>Sun, 29 Nov 2026 23:13:46 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【波斯湾沙特原油装船作业在短暂停滞后回升】卫星影像显示，三艘油轮出现在沙特波斯湾核心原油出口设施开展装油作业，标志着原油装运活动有望从近三个月最清淡的一周中回暖。这批船舶是周末在延迟更新的卫星影像中捕捉到的拉斯坦努拉港区画面。在此之前，欧盟哨兵一号、哨兵二号卫星自周一以来的7组影像显示，五天周期内仅有两艘超大型原油轮停靠。每艘超大型原油轮可装载约200万桶原油。五天滚动统计下，这是自9月1日结束的统计周期以来的最低值；而11月22日之前的周期内，港区至少有8艘不同油轮停靠。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfz3530165.d.html</link>
-            <guid>5245857</guid>
-            <pubDate>Sun, 29 Nov 2026 15:43:12 GMT</pubDate>
+            <title><![CDATA[【稳市政策增强信心 机构看好A股修复行情延续】过去一周，A股走出先抑后扬行情。受稳市政策集中催化，11月27日下午主要指数集体大幅冲高，市场情绪快速修复。最新机构策略展望研报认为，11月27日召开的国务院常务会议大篇幅提及资本市场工作，释放多重鲜明信号。短期市场风险偏好有望持续修复，反弹行情仍具备演绎空间。（上海证券报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0094508.d.html</link>
+            <guid>5246328</guid>
+            <pubDate>Sun, 29 Nov 2026 23:12:51 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[也门政府军：过去数小时内，对胡塞武装据点实施了723次打击。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrhc0305217.d.html</link>
-            <guid>5245854</guid>
-            <pubDate>Sun, 29 Nov 2026 15:40:28 GMT</pubDate>
+            <title><![CDATA[【持续完善稳市机制 A股韧性有望进一步增强】11月27日召开的国务院常务会议，研究持续深化资本市场投融资综合改革工作。稳市场政策接续落地信号明确：融资保证金比例下调于11月30日正式施行；首批场外股债恒定比例指数基金在本周由证监会组织上报。市场分析人士认为，稳市场政策效果有望逐步显现，全国规模以上工业企业利润回升，中长期资金和产业资本持续加码态势显现。政策面、基本面、资金面正在形成同向合力，A股的回暖因素不只是单点支撑，更是多重力量在共同托举。随着存量政策加快落地、增量政策择机出台，资本市场韧性和信心有望进一步增强。（中国证券报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq8105654.d.html</link>
+            <guid>5246327</guid>
+            <pubDate>Sun, 29 Nov 2026 23:12:45 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[俄罗斯副总理诺瓦克表示，欧佩克+最大产能将在6月获批。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfw8333122.d.html</link>
-            <guid>5245853</guid>
-            <pubDate>Sun, 29 Nov 2026 15:39:14 GMT</pubDate>
+            <title><![CDATA[韩华集团正洽谈出售其先进材料业务。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3317794.d.html</link>
+            <guid>5246324</guid>
+            <pubDate>Sun, 29 Nov 2026 23:12:28 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[沙特阿拉伯10月份净外国资产为1.592万亿沙特里亚尔（约合28200亿元人民币）。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfw8332374.d.html</link>
-            <guid>5245852</guid>
-            <pubDate>Sun, 29 Nov 2026 15:37:10 GMT</pubDate>
+            <title><![CDATA[【以色列将允许首批外国维和人员进驻加沙】以色列外交部周日表示，将允许国际稳定部队(ISF)首批人员进入加沙。此前，以色列受到压力，要求其扫除障碍，推动美国总统唐纳德·特朗普的和平计划取得进展。以色列外交部称，这批人员将负责解除哈马斯武装，并称此举为“初步试点”。“以色列的目标很明确，也从未改变：解除哈马斯武装。”以色列外交部表示，“在哈马斯解除武装、整个加沙地带实现非军事化之前，加沙不会启动任何重建工作。”和平委员会一名官员表示，由特朗普创建的和平委员会将派出代表团，于周一在白宫与特朗普会面。代表团成员包括特朗普的女婿贾里德·库什纳、领导该委员会的保加利亚前政治人物Nickolay Mladenov，以及英国前首相托尼·布莱尔。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq8104827.d.html</link>
+            <guid>5246322</guid>
+            <pubDate>Sun, 29 Nov 2026 23:11:21 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[伊朗议长卡利巴夫：伊朗在同美国、以色列的常规战争中已形成威慑能力。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrhc0299564.d.html</link>
-            <guid>5245842</guid>
-            <pubDate>Sun, 29 Nov 2026 15:25:29 GMT</pubDate>
+            <title><![CDATA[小米雷军：小米持续加大研发投入：今年第三季度研发投入92亿；前9个月累计已达274亿，同比增加17%。]]></title>
+            <guid>5246319</guid>
+            <pubDate>Sun, 29 Nov 2026 23:10:54 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[欧佩克+将产能审查延长至2027年。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamrfw3876726.d.html</link>
-            <guid>5245836</guid>
-            <pubDate>Sun, 29 Nov 2026 15:17:34 GMT</pubDate>
+            <title><![CDATA[【节能降碳“开关”在供应商手里 企业工作重心从厂内转到链上】近期，多个省份2026年度绿色制造名单进入公示阶段，今年新增的“绿色供应链领航企业”名单位列其中。在申报推荐条件里，建立健全绿色采购管理制度，是企业一项重要考评指标。与此同时，在国内外政策引导、下游客户要求、绿色消费价值传导等多重因素影响下，越来越多上市公司把绿色采购嵌入日常经营。记者采访了解到，绿色采购落地，对企业供应链管理能力提出较高要求。供应商数据质量参差不齐、供应链体系繁杂，企业推进绿色采购，还需要破解数据核验、成本管控等难点，对企业的管理与决策能力形成考验。（中国证券报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq3655628.d.html</link>
+            <guid>5246318</guid>
+            <pubDate>Sun, 29 Nov 2026 23:10:40 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【沙特主导联军称对胡塞武装采取军事行动】沙特阿拉伯主导的多国联军发言人图尔基·马利基当地时间29日称，联军针对也门胡塞武装袭击平民和民用设施的行为采取军事行动，拦截并摧毁胡塞武装向沙特发射的3枚弹道导弹。马利基还表示，也门南部城市亚丁是不可逾越的“红线”，联军将采取一切必要措施保护这座城市。（央视新闻）]]></title>
-            <guid>5245832</guid>
-            <pubDate>Sun, 29 Nov 2026 15:14:58 GMT</pubDate>
+            <title><![CDATA[【142家公司现金分红总额近200亿元 常态化分红生态持续向好】Wind数据显示，截至2026年11月27日12时，以2026年三季报作为报告期进行统计，A股上市公司共有142家公司披露分红实施方案，现金分红总额为196.31亿元。业内人士表示，伴随分红约束刚性增强、正向激励持续加码，上市公司股东回报意识有望显著提升，分红方案的稳定性、可预期性将不断改善。常态化分红生态逐步成型，既能够以稳定现金流回报回馈广大投资者，也有助于引导市场树立价值投资理念，夯实资本市场高质量发展根基。（经济参考报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3316051.d.html</link>
+            <guid>5246317</guid>
+            <pubDate>Sun, 29 Nov 2026 23:09:54 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[也门政府军：以炮击和无人机袭击了马里卜省各战线上的胡塞武装集结地。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyf0422488.d.html</link>
-            <guid>5245831</guid>
-            <pubDate>Sun, 29 Nov 2026 15:04:17 GMT</pubDate>
+            <title><![CDATA[【申万宏源：油价周期性涨价压力缓解 中长期底部仍有抬升】申万宏源发布研报称，成品油库存达到历史低位后，目前原油价格本质上是对成品油价格的回归。近两季看通航与停产退出节奏，决定近端实货溢价回吐速度；2027年看斜率，海湾复产叠加非OPEC增产推动供需转松，价格中枢逐季下移；中长期看底部，剩余产能与战略储备两端缓冲均薄，中枢抬升至75美元/桶。价格预期方面，该行维持2026年四季度布伦特中枢90美元/桶，2027年逐季下行，中长期中枢75美元/桶。该水平高于2025年平均水平，即价格中枢较冲突前系统性抬升，难以回落至冲突前水平。柴油裂解回落至常态以下、期限结构由倒挂转为正价差、馏分油库存底部稳定上行，可作为中枢下移的三大验证指标。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3315929.d.html</link>
+            <guid>5246314</guid>
+            <pubDate>Sun, 29 Nov 2026 23:09:43 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[以色列正直党领导人艾森科特与贝内特结束会晤，表示双方团队继续谈判以敲定联合协议。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyc3645906.d.html</link>
-            <guid>5245830</guid>
-            <pubDate>Sun, 29 Nov 2026 15:03:49 GMT</pubDate>
+            <title><![CDATA[【国泰海通：AI视频走向院线 关注院线与影视制作双线机会】国泰海通发布研报称，AI有望推动电影产业从传统制作向智能化生产转型，降低制作成本、扩大优质内容供给。关注院线与影视制作双线机会。1）院线端：AI降低电影制作门槛，有望推动优质影片供给增加，带动观影频次、院线上座率及票房收入提升。2）制作端：AI有望降低单部影片成本、缩短制作周期，具备优质IP储备及成熟制作体系的影视公司，有望提升内容产能及盈利能力。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq8103850.d.html</link>
+            <guid>5246313</guid>
+            <pubDate>Sun, 29 Nov 2026 23:09:27 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[也门胡塞武装：对沙特目标实施了五次军事行动。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy4002201.d.html</link>
-            <guid>5245829</guid>
-            <pubDate>Sun, 29 Nov 2026 15:02:20 GMT</pubDate>
+            <title><![CDATA[【Ampol暂停澳大利亚最大绿色燃料炼油厂计划】Ampol有限公司已暂停建设澳大利亚最大绿色燃料炼油厂的相关工作，等待该国低碳液体燃料政策进一步明朗。这家燃料零售商此前与IFM投资者公司（IFM Investors Pty Ltd.）及GrainCorp有限公司（GrainCorp Ltd.）合作，计划在布里斯班建设该炼油厂。该工厂将利用菜籽油、废弃食用油和动物脂肪，每年生产多达7.5亿升可持续航空燃料（SAF）和可再生柴油。根据Ampol的报告，该项目预计耗资10亿至20亿澳元（约合6.65亿美元）。Ampol在周一的一份声明中表示，该项目代表着保障燃料安全以及降低重型运输和航空业碳排放的“长期机遇”。公司表示，做出暂停决定是因为“需要等待政府政策设定的时间表和最终形式更加明确”。GrainCorp的一位发言人表示认可Ampol的决定，并称“我们依然认为国内（可再生燃料）产业具有巨大机遇”。IFM投资者公司暂未对此作出回应。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3314391.d.html</link>
+            <guid>5246312</guid>
+            <pubDate>Sun, 29 Nov 2026 23:07:44 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[飞利浦推出SmartDiagnost，这是一款面向当今放射科团队的高端数字X射线摄影系统。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy4001663.d.html</link>
-            <guid>5245828</guid>
-            <pubDate>Sun, 29 Nov 2026 15:01:11 GMT</pubDate>
+            <title><![CDATA[【百度集团：正考虑宣派首次现金股息】百度集团在港交所公告，公司董事会现正考虑宣派及派付公司首次现金股息，以进一步提升股东回报。若董事会决定进行，宣派股息将于2026年12月10日（星期四）以董事会决议案方式批准。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0090525.d.html</link>
+            <guid>5246311</guid>
+            <pubDate>Sun, 29 Nov 2026 23:07:22 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【微软曾考虑收购Substack】在过去一年中，微软与Substack进行了收购谈判，认为这家新闻通讯初创公司可能有助于推动其旗下领英（LinkedIn）平台的增长。但这些讨论最终无果而终，Substack转而选择进行新一轮融资。Substack及其主要竞争对手Beehiiv正面临发展的转折点：据报道，尽管这两家公司在2020年代初乘着电子邮件新闻通讯的热潮迅速崛起，但如今这些通讯的受关注度已大不如前，部分原因是人工智能改变了人们与收件箱的互动方式。Beehiiv未能实现第三季度的营收目标，同时其用户注册量下降了22%。此前有意收购Substack的还包括埃隆·马斯克，其旗下的SpaceX控制着原名为Twitter的平台X。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyf0420036.d.html</link>
-            <guid>5245827</guid>
-            <pubDate>Sun, 29 Nov 2026 14:58:21 GMT</pubDate>
+            <title><![CDATA[西班牙保守派反对党人民党（People's Party）和Vox党目前在计票99.15%后拥有多数席位。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq3652626.d.html</link>
+            <guid>5246300</guid>
+            <pubDate>Sun, 29 Nov 2026 23:04:47 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[市场消息：美国“黑色星期五”线上销售额突破130亿美元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3994713.d.html</link>
-            <guid>5245808</guid>
-            <pubDate>Sun, 29 Nov 2026 14:42:10 GMT</pubDate>
+            <title><![CDATA[【酷芯微电子香港IPO拟筹资不超过4.503亿港元】据港交所文件显示，合肥酷芯微电子股份有限公司香港IPO发售343万股股份，发售价区间为每股125.00至131.20港元。据计算，该公司拟筹资不超过4.503亿港元（约合5750万美元）。若启动下调机制，发售价将为每股116.56港元。预计将于12月8日开始挂牌交易。华泰国际为独家保荐人。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3311550.d.html</link>
+            <guid>5246291</guid>
+            <pubDate>Sun, 29 Nov 2026 23:03:36 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国众议员麦考尔：特朗普对黄仁勋的干预构成安全风险。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyc3633368.d.html</link>
-            <guid>5245801</guid>
-            <pubDate>Sun, 29 Nov 2026 14:35:51 GMT</pubDate>
+            <title><![CDATA[西班牙：人民党和呼声党如果达成联合协议，将获得足够票数取得多数席位。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0086097.d.html</link>
+            <guid>5246275</guid>
+            <pubDate>Sun, 29 Nov 2026 23:01:23 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国众议员麦考尔表示：不会接受恢复黄仁勋的CEO职务。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyf0408524.d.html</link>
-            <guid>5245795</guid>
-            <pubDate>Sun, 29 Nov 2026 14:33:34 GMT</pubDate>
+            <title><![CDATA[韩国10月工业产值同比增长16.1%，高于预期的16.6%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3308780.d.html</link>
+            <guid>5246273</guid>
+            <pubDate>Sun, 29 Nov 2026 23:00:15 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国众议员吉姆·希姆斯：数周来一直试图让SpaceX回答乌克兰相关问题。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy8437835.d.html</link>
-            <guid>5245791</guid>
-            <pubDate>Sun, 29 Nov 2026 14:30:03 GMT</pubDate>
+            <title><![CDATA[韩国10月工业产值环比下降3.6%；预期下降0.9%。]]></title>
+            <guid>5246272</guid>
+            <pubDate>Sun, 29 Nov 2026 23:00:08 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【沙特主导联军称对胡塞武装采取军事行动】沙特阿拉伯主导的多国联军发言人图尔基·马利基29日说，联军针对也门胡塞武装袭击平民和民用设施的行为采取军事行动，拦截并摧毁胡塞武装向沙特发射的3枚弹道导弹。马利基还表示，将采取一切必要措施保护也门南部城市亚丁。马利基当天在社交媒体上发表多份声明称，联军摧毁了也门北部萨达省一处弹道导弹发射装置。沙特防空部队拦截并摧毁两枚飞向沙特东部省的弹道导弹和一枚飞向首都利雅得的弹道导弹。拦截产生的碎片未造成人员受伤。 据阿拉比亚电视台报道，马利基29日表示，亚丁是不可逾越的“红线”，联军将采取一切必要措施保护这座城市。 阿拉比亚电视台当天还援引也门荷台达省消息人士的话报道称，多国联军对该省拉斯伊萨港内的部分区域实施了至少3次空袭，港口泊位遭到打击。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3985370.d.html</link>
-            <guid>5245778</guid>
-            <pubDate>Sun, 29 Nov 2026 14:19:53 GMT</pubDate>
+            <title><![CDATA[西班牙人民党领袖费霍结束胜选演讲，未提及任何与极右翼政党Vox组建联盟的计划。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq8098174.d.html</link>
+            <guid>5246256</guid>
+            <pubDate>Sun, 29 Nov 2026 22:58:45 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特：消费者信心指标显示出政治情绪。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3983945.d.html</link>
-            <guid>5245772</guid>
-            <pubDate>Sun, 29 Nov 2026 14:16:03 GMT</pubDate>
+            <title><![CDATA[西班牙保守派人民党领袖费霍：我们将毫不拖延地组建政府。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3307074.d.html</link>
+            <guid>5246245</guid>
+            <pubDate>Sun, 29 Nov 2026 22:55:51 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特表示，美国总统特朗普仍可动用许多法律授权来实施关税。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3983286.d.html</link>
-            <guid>5245769</guid>
-            <pubDate>Sun, 29 Nov 2026 14:14:26 GMT</pubDate>
+            <title><![CDATA[西班牙保守派人民党领袖费霍宣称在周日选举中获胜。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3300942.d.html</link>
+            <guid>5246208</guid>
+            <pubDate>Sun, 29 Nov 2026 22:44:05 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[约旦最高上诉法院维持对致命教堂袭击事件肇事者的死刑判决。]]></title>
-            <guid>5245768</guid>
-            <pubDate>Sun, 29 Nov 2026 14:14:19 GMT</pubDate>
+            <title><![CDATA[【也门胡塞武装称对停火倡议作出“积极回应”】也门胡塞武装“最高政治委员会”主席迈赫迪·马沙特29日通过该组织控制的马西拉电视台发表声明说，胡塞武装已对一份由阿曼斡旋的与沙特阿拉伯的和平倡议作出“积极回应”，但沙特方面尚未回应。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq3634768.d.html</link>
+            <guid>5246122</guid>
+            <pubDate>Sun, 29 Nov 2026 22:23:29 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[俄罗斯称已袭击位于乌克兰哈尔科夫的菲利普·莫里斯烟草工厂。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyc3624159.d.html</link>
-            <guid>5245767</guid>
-            <pubDate>Sun, 29 Nov 2026 14:13:06 GMT</pubDate>
+            <title><![CDATA[黄仁勋预计不会出席2026年英伟达华盛顿GTC大会的公开活动。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0068328.d.html</link>
+            <guid>5246101</guid>
+            <pubDate>Sun, 29 Nov 2026 22:22:51 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特谈卢特尼克与贝森特：总统特朗普允许人们有不同意见。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyf0400416.d.html</link>
-            <guid>5245766</guid>
-            <pubDate>Sun, 29 Nov 2026 14:12:45 GMT</pubDate>
+            <title><![CDATA[【航天员张志远、黎家盈、穆罕默德·齐尚·阿里全部顺利出舱】神舟二十三号载人飞船返回舱成功着陆。航天员张志远、黎家盈、穆罕默德·齐尚·阿里全部顺利出舱。（央视新闻）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3289505.d.html</link>
+            <guid>5246077</guid>
+            <pubDate>Sun, 29 Nov 2026 22:14:59 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【伊朗外长要求伊拉克阻止第三方势力袭击伊朗】据一份声明称，伊朗外长阿巴斯·阿拉格齐周日在德黑兰向伊拉克国家安全顾问卡西姆·阿布迪表示，伊拉克必须防止“第三方”利用其领土对伊朗发动袭击。阿拉格齐补充说，防止此类事件发生是一项国际法义务，同时也是友好邻国之间应有的期待。阿布迪表示，伊拉克正在采取措施，防止第三方利用其领土从事非法或威胁安全的活动。双方还讨论了边境安全问题。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3979656.d.html</link>
-            <guid>5245762</guid>
-            <pubDate>Sun, 29 Nov 2026 14:07:09 GMT</pubDate>
+            <title><![CDATA[【SpaceX否认伊朗使用“星链”对美军发动袭击】当地时间11月29日，美国太空探索技术公司（SpaceX）公司否认伊朗军队曾利用其该公司旗下卫星通信系统“星链”对美军基地实施打击。SpaceX发表声明称，《华盛顿邮报》的这篇报道“完全失实”，称没有任何证据表明伊朗军队曾使用过“星链 ”，并要求撤回该报道。美国《华盛顿邮报》28日爆料，美国和以色列2月底对伊朗实施军事打击后，伊朗曾利用“星链”对美军基地实施打击。（央视新闻）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0065072.d.html</link>
+            <guid>5246057</guid>
+            <pubDate>Sun, 29 Nov 2026 22:12:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特：最终是私营部门董事会就黄仁勋（的去留）作出了决定。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy8427692.d.html</link>
-            <guid>5245760</guid>
-            <pubDate>Sun, 29 Nov 2026 14:05:35 GMT</pubDate>
+            <title><![CDATA[【航天员黎家盈已经出舱】神舟二十三号载人飞船返回舱成功着陆。航天员黎家盈安全顺利出舱。（央视新闻）]]></title>
+            <guid>5246054</guid>
+            <pubDate>Sun, 29 Nov 2026 22:10:45 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[市场消息：英伟达支持的新兴云服务商CoreWeave和Nebius面临被剔除纳斯达克100指数的风险。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy8426825.d.html</link>
-            <guid>5245758</guid>
-            <pubDate>Sun, 29 Nov 2026 14:03:48 GMT</pubDate>
+            <title><![CDATA[【以色列安全内阁允许国际稳定部队首批试点人员进入加沙】当地时间29日，以色列外交部在社交媒体发表声明称，以安全内阁当晚决定，允许国际稳定部队首批试点人员进入加沙地带，其唯一明确任务是解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装。（央视新闻）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3287947.d.html</link>
+            <guid>5246053</guid>
+            <pubDate>Sun, 29 Nov 2026 22:10:24 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【巴基斯坦西南部矿工车辆遇袭致11人死亡】巴基斯坦警方29日说，两辆载有煤矿工人的车辆当天在该国西南部俾路支省遭不明身份枪手伏击，造成11人死亡。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3977338.d.html</link>
-            <guid>5245757</guid>
-            <pubDate>Sun, 29 Nov 2026 14:02:39 GMT</pubDate>
+            <title><![CDATA[百度将于12月10日召开董事会会议，考虑派发股息。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0063523.d.html</link>
+            <guid>5246052</guid>
+            <pubDate>Sun, 29 Nov 2026 22:08:27 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[飞利浦：飞利浦下一代模块化CT平台Novion的愿景，其设计旨在同时提供光谱CT功能。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyf0394592.d.html</link>
-            <guid>5245753</guid>
-            <pubDate>Sun, 29 Nov 2026 14:00:51 GMT</pubDate>
+            <title><![CDATA[【西班牙首相桑切斯承认在议会选举中落败】据埃菲社报道，西班牙首相桑切斯29日晚致电人民党领导人费霍，承认在当天举行的议会选举中落败。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0062697.d.html</link>
+            <guid>5246051</guid>
+            <pubDate>Sun, 29 Nov 2026 22:06:51 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【卓翼科技研发与智能制造中心项目签约落户南昌】11月29日，卓翼科技（南昌）研发与智能制造中心项目签约活动举行。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyf0391370.d.html</link>
-            <guid>5245752</guid>
-            <pubDate>Sun, 29 Nov 2026 13:54:15 GMT</pubDate>
+            <title><![CDATA[【航天员张志远已经出舱】神舟二十三号载人飞船返回舱成功着陆。航天员张志远安全顺利出舱。（央视新闻）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq8076198.d.html</link>
+            <guid>5246049</guid>
+            <pubDate>Sun, 29 Nov 2026 22:01:42 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【内塔尼亚胡与埃森科特面谈后 利库德集团与正直党发表联合声明】当地时间11月29日，以色列看守政府总理内塔尼亚胡与获以总统授权组阁的正直党领导人埃森科特在特拉维夫举行会面。会后，内塔尼亚胡领导的利库德集团和正直党发表联合声明称，此次会谈以安全简报开场，随后转入关于组建跨阵营大联合政府的讨论。会谈在务实氛围中进行，双方均努力弥合彼此间存在的巨大分歧。声明未再披露其他内容。 有消息称，埃森科特在会谈中向内塔尼亚胡表示，他目前更专注于同反对派阵营内的政治伙伴合作，他欢迎内塔尼亚胡领导的利库德集团在新政府正式成立后再加入。他还表示，双方将不再举行进一步会晤。  （央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyf0390991.d.html</link>
-            <guid>5245751</guid>
-            <pubDate>Sun, 29 Nov 2026 13:53:25 GMT</pubDate>
+            <title><![CDATA[【特朗普称赞黄仁勋，称其将推出新芯片】美国总统特朗普称，英伟达能发展到今天离不开黄仁勋。他表示黄仁勋即将推出新芯片，相信没有其他人能够造出这类芯片，新品性能大幅领先Blackwell，并称黄仁勋是行业史上最杰出的人物，美国要保护这名天才。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamzvs3755925.d.html</link>
+            <guid>5246046</guid>
+            <pubDate>Sun, 29 Nov 2026 21:52:53 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【俄国防部称继续打击乌军工厂、桥梁和船只】俄罗斯国防部29日发布通报称，俄武装力量过去一夜继续使用无人机打击乌克兰军队使用的工厂、桥梁和海上船只。通报说，俄军在扎波罗热地区打击了一处横跨第聂伯河的公路铁路两用桥梁，乌方使用该桥梁给顿巴斯地区的乌军部队运送军用物资。俄军还打击了乌克兰波尔塔瓦州一处为乌军生产弹药的工厂，打击了苏梅州一处存放乌军远程和中程无人机的仓库。此外，俄军在敖德萨市西南的黑海海域打击了一艘载有乌军物资的干货船。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3970731.d.html</link>
-            <guid>5245749</guid>
-            <pubDate>Sun, 29 Nov 2026 13:47:48 GMT</pubDate>
+            <title><![CDATA[俄罗斯：受气旋影响，楚科奇地区进出航班已暂停。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamzvx0187279.d.html</link>
+            <guid>5246045</guid>
+            <pubDate>Sun, 29 Nov 2026 21:49:34 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【西藏阿里地区首个风电项目全容量并网发电】11月29日，西藏自治区阿里地区首个风电项目——中广核阿里改则县5万千瓦风电项目全容量并网发电。这一项目预计年上网电量达1.3亿千瓦时，将为阿里地区民生保障和经济社会发展提供坚实的绿色能源支撑。（新华社）]]></title>
-            <guid>5245746</guid>
-            <pubDate>Sun, 29 Nov 2026 13:44:38 GMT</pubDate>
+            <title><![CDATA[航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功。（央视新闻）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamzvs3754605.d.html</link>
+            <guid>5246044</guid>
+            <pubDate>Sun, 29 Nov 2026 21:48:58 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[伊朗和伊拉克讨论防止从伊拉克领土发动袭击。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy8416918.d.html</link>
-            <guid>5245742</guid>
-            <pubDate>Sun, 29 Nov 2026 13:42:39 GMT</pubDate>
+            <title><![CDATA[新西兰10月份新增就业岗位环比增长0.3%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamzvs3753114.d.html</link>
+            <guid>5246043</guid>
+            <pubDate>Sun, 29 Nov 2026 21:46:15 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[伊朗外长阿拉格齐在德黑兰会见伊拉克国家安全顾问。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3967959.d.html</link>
-            <guid>5245741</guid>
-            <pubDate>Sun, 29 Nov 2026 13:42:28 GMT</pubDate>
+            <title><![CDATA[美国总统特朗普：正在将大量罪犯驱逐出境。他们是在拜登政府时期进入美国的。这是一项非常艰难的工作。他们会躲藏，但我们已经将数百万这样的人驱逐出境。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamzvv3408862.d.html</link>
+            <guid>5246038</guid>
+            <pubDate>Sun, 29 Nov 2026 21:45:54 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【韩国警方调查已故“满分学霸”涉嫌AI作弊案】据韩国媒体11月29日报道，韩国一名涉嫌利用人工智能（AI）作弊获得满分的考生死亡后，警方继续调查该案，以查明其是否作弊以及是否有同伙。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3967829.d.html</link>
-            <guid>5245739</guid>
-            <pubDate>Sun, 29 Nov 2026 13:42:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[据代表透露，OPEC+旗下一个工作组将停止每月举行有关产量的会议。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyc3600764.d.html</link>
-            <guid>5245731</guid>
-            <pubDate>Sun, 29 Nov 2026 13:29:16 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【金龙鱼：目前大健康业务整体进展良好 产品复购情况较好】金龙鱼(300999)在投资者关系活动记录表中披露，目前大健康业务整体进展良好。公司已推出甘油二酯油（DAG油）、植物甾醇系列、低GI米面产品、卵磷脂、小麦胚芽等产品，上市后获得了广泛好评。目前主要通过产品体验和口碑传播为主的方式进行推广，产品复购情况较好。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3958156.d.html</link>
-            <guid>5245724</guid>
-            <pubDate>Sun, 29 Nov 2026 13:22:18 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【德国天然气库容率大幅下降】据德国媒体28日报道，一份最新报告显示，德国天然气储存设施的储气量降至总容量的54.5%，大幅低于常年同期。德国联邦网络局发布的报告显示，随着寒潮来袭、取暖需求增加，德国天然气消耗增大，库容率降至54.5%。去年同期，德国天然气库容率约为68%。德国联邦网络局表示，目前天然气库容率大幅低于常年同期，该机构“非常严肃”地看待当前状况。德国能源储存倡议协会本月早些时候警告，德国进入供暖季时储气水平已处于历史低位，如果遭遇极端寒冬，天然气供应恐无法完全得到保障。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyf0372189.d.html</link>
-            <guid>5245723</guid>
-            <pubDate>Sun, 29 Nov 2026 13:18:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【神舟二十三号载人飞船返回舱即将返回 空中分队准备就绪】神舟二十三号载人飞船将于近日返回地球，担负搜救回收任务的空中分队已完成各项准备，为航天员张志远、黎家盈、穆罕默德·齐尚·阿里护航。此次任务在冬季戈壁环境开展，基本流程为暗夜搜索、凌晨处置、天亮收尾。空中分队是首批抵达现场的力量，任务是在第一时间发现返回舱、回传图像信号，并抵达着陆现场。空中分队飞行员文荃介绍：“进驻着陆场以来，我们先后完成24次单独训练和3次全系统综合演练，内容涵盖空域勘察、收拢飞行、低空悬停、地形勘察及多起降点实飞实降。”（新华社）]]></title>
-            <guid>5245722</guid>
-            <pubDate>Sun, 29 Nov 2026 13:17:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[市场消息：印度商务部长可能于12月1日至5日访问加拿大。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy3956033.d.html</link>
-            <guid>5245721</guid>
-            <pubDate>Sun, 29 Nov 2026 13:17:20 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【刘国中在山东调研时强调 扎实做好冬季农业生产工作】中共中央政治局委员、国务院副总理刘国中11月29日到山东调研。他强调，要深入学习贯彻党的二十届五中全会精神，全面贯彻习近平总书记关于“三农”工作的重要论述，按照党中央、国务院部署，压紧压实责任，强化工作举措，毫不放松抓好冬季农业生产工作，扎实做好“菜篮子”产品稳产保供，为经济社会发展提供有力保障。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyf0365516.d.html</link>
-            <guid>5245716</guid>
-            <pubDate>Sun, 29 Nov 2026 13:03:18 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[据西班牙内政部数据显示，西班牙选举截至下午2点投票率为45%，2023年同期为40.5%。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy8398604.d.html</link>
-            <guid>5245715</guid>
-            <pubDate>Sun, 29 Nov 2026 13:02:43 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[埃森科特向内塔尼亚胡表态：坚守反对派阵营。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkyf0361483.d.html</link>
-            <guid>5245710</guid>
-            <pubDate>Sun, 29 Nov 2026 12:54:14 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[埃森科特向内塔尼亚胡表态：欢迎在新政府组建后加入。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamkxy8394771.d.html</link>
-            <guid>5245709</guid>
-            <pubDate>Sun, 29 Nov 2026 12:53:25 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[以色列反对派领导人艾森科特与内塔尼亚胡因重大分歧中止会谈。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0488378.d.html</link>
-            <guid>5245708</guid>
-            <pubDate>Sun, 29 Nov 2026 12:47:30 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【猎奇智能：披露创业板IPO网上摇号中签结果】猎奇智能公告称，公司首次公开发行1375.00万股A股并在创业板上市的申请已获深交所上市委审议通过及中国证监会同意注册。本次网上发行中签摇号仪式已在公证监督下完成，中签号码共9625个，每个中签号码可认购500股公司股票。网上中签投资者需于2026年11月30日（T+2日）确保资金账户有足额新股认购资金，不足部分视为放弃认购，放弃认购股份由保荐人（主承销商）国泰海通包销。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesa4065822.d.html</link>
-            <guid>5245706</guid>
-            <pubDate>Sun, 29 Nov 2026 12:34:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【日本拟重新定义“老年人” 或将门槛提升至70岁】据日本媒体29日报道，日本执政党自民党近期拟向政府提议，修改老年人最低年龄标准，以应对人口减少和老龄化相关问题。自民党方面建议将老年人最低年龄门槛提升至70岁或75岁。 这一提议由自民党下属的人口战略本部提出，预计下月提交给日本政府。现阶段，日本老年人最低年龄标准为65岁。自民党方面表示，在日本人口减少背景下，应重新审视老年人的定义，讨论将老年人的最低年龄标准提升至70岁或75岁。自民党希望上述提议能写入日本政府年底前发布的“人口综合战略”中。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0478291.d.html</link>
-            <guid>5245705</guid>
-            <pubDate>Sun, 29 Nov 2026 12:31:47 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【伊拉克判处7名法国籍“伊斯兰国”成员终身监禁】伊拉克最高司法委员会29日发表声明说，伊拉克卡尔赫刑事法院以加入极端组织“伊斯兰国”的罪名，判处该组织7名法国籍成员终身监禁，另外两名法国籍成员被判处15年监禁。声明说，此次宣判后，已有35名法国籍人员获刑，他们均为此前被从叙利亚转移至伊拉克的“伊斯兰国”成员。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesf3696899.d.html</link>
-            <guid>5245704</guid>
-            <pubDate>Sun, 29 Nov 2026 12:22:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【福瑞泰克高清摄像头量产交付，将配套多款车型】近日，福瑞泰克方面表示，其800万像素单目前视摄像头模组FVM85已实现规模化量产交付。该模组已获国内头部自主品牌车企定点，将为其多款车型提供前向视觉感知支持。FVM85面向远距离目标和复杂光照下的前视成像需求。800万像素成像有助于保留远处车辆、行人等目标的图像细节，为驾驶辅助系统的感知算法提供输入。模组还支持LED闪烁抑制，可减轻LED光源在画面中的闪烁。据福瑞泰克介绍，FVM85采用平台化设计，可适配多款主流系统级芯片（SoC）平台。车企可根据车型需求，在既有平台上选用不同规格的前视模组，减少重复适配工作。（新浪科技）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesf3695201.d.html</link>
-            <guid>5245702</guid>
-            <pubDate>Sun, 29 Nov 2026 12:19:06 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[内塔尼亚胡与艾森科特寻求弥合“重大分歧”。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0468687.d.html</link>
-            <guid>5245701</guid>
-            <pubDate>Sun, 29 Nov 2026 12:13:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[路易威登计划在销售下滑后更换中国区负责人。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesf3691884.d.html</link>
-            <guid>5245700</guid>
-            <pubDate>Sun, 29 Nov 2026 12:12:49 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【证券时报评论：资本市场稳市有支撑，改革有后劲】文章称，稳市既要稳住当下，更要谋及长远。会议对完善保险、企业年金、社保基金等中长期资金入市支持引导政策作出部署，着眼点不仅是入市比例，更是入市之后能否留得住、用得好。10月初以来，公募基金、券商自营、私募证券、社保基金、保险资金等相继净买入，上市公司预计回购增持金额上限超1100亿元，专业机构等市场参与各方与“国家队”一起，形成了稳市合力，推动资本市场内在稳定性持续强化。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0466566.d.html</link>
-            <guid>5245699</guid>
-            <pubDate>Sun, 29 Nov 2026 12:10:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[伊朗核事务负责人埃斯拉米表示，国际原子能机构若不谴责军事打击，就无权要求检查遭袭核设施。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesf3689742.d.html</link>
-            <guid>5245698</guid>
-            <pubDate>Sun, 29 Nov 2026 12:09:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【罗文当选中共河北省委书记】中共河北省第十一届委员会第一次全体会议11月29日选举罗文为省委书记，赵辰昕、常斌为省委副书记，当选为省委常委的还有陈少波（土家族）、耿长有、王刚、葛巧红（女）、王娇萍（女）、王立彤、赵新海、王曦（满族）、刘靖。中共河北省第十一届纪委第一次全体会议选举耿长有为省纪委书记，张秀新、金轶、王国铭、吴红智（女）为省纪委副书记。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesf3682577.d.html</link>
-            <guid>5245696</guid>
-            <pubDate>Sun, 29 Nov 2026 11:52:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【伊朗海军：霍尔木兹海峡将继续保持关闭状态】据伊朗伊斯兰共和国通讯社报道，伊朗海军司令伊拉尼29日表示，霍尔木兹海峡将继续保持关闭状态，直至伊朗的敌人承认伊朗国家地位并尊重伊朗人民。伊拉尼当天在一场活动上表示，针对伊朗的海上封锁“已被打破”，“‘封锁’一词必须永远从伊朗敌人的词汇中删除”。伊拉尼还表示，伊朗海军已做好与敌人对抗的准备。他同时指责外部势力破坏地区安全，并呼吁地区国家不要支持危害地区安全的行为。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesa8492098.d.html</link>
-            <guid>5245693</guid>
-            <pubDate>Sun, 29 Nov 2026 11:42:51 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【湄公河流域五国举行峰会推进全面合作】据拉美社11月28日报道，湄公河流域五国领导人28日通过了第十一届伊洛瓦底江—湄南河—湄公河经济合作战略（ACMECS）峰会联合声明。 为实现建设繁荣、智慧、可持续的ACMECS地区的共同目标，泰国、老挝、柬埔寨、越南和缅甸领导人一致同意在贸易、投资、工业、农业、交通、教育、环境和能源等多个领域开展全面合作。（参考消息）]]></title>
-            <guid>5245692</guid>
-            <pubDate>Sun, 29 Nov 2026 11:39:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【伊朗美元汇率首次突破300万里亚尔】据追踪伊朗市场报价的网站数据显示，周日，美元在伊朗公开外汇市场的汇率首次达到300万里亚尔，并在交易期间创下3,047,000里亚尔的历史新高。随后里亚尔略有回升，美元交易价格回落至2,989,808里亚尔。TGJU指出，目前的官方汇率约为1美元兑196万里亚尔。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesa4040879.d.html</link>
-            <guid>5245691</guid>
-            <pubDate>Sun, 29 Nov 2026 11:37:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[【超470亿元！深市公司密集披露回购增持计划】深市上市公司回购增持热情持续升温。数据显示，2026年以来，深市公司累计披露回购计划542家次，回购金额上限为1877.87亿元；披露增持计划232家次，增持金额上限为320.22亿元，二者合计近2200亿元。进入11月，深市公司回购增持力度进一步加大，截至11月29日，深市公司累计披露回购计划175家次，回购金额上限为399.95亿元；披露增持计划50家次，增持金额上限为74.79亿元，二者合计达474.74亿元。与此同时，上市公司回购增持计划也在持续推进。11月以来，深市公司披露回购进展475家次、增持进展72家次，回购增持相关公告合计达772份。]]></title>
-            <guid>5245690</guid>
-            <pubDate>Sun, 29 Nov 2026 11:28:48 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[津巴布韦正寻求从欧洲获得25亿美元贷款，用于偿还其对世界银行的债务。]]></title>
-            <guid>5245689</guid>
-            <pubDate>Sun, 29 Nov 2026 11:27:40 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[据乌克兰报道：乌克兰国防部情报总局部队袭击了俄罗斯萨马拉州陶里亚蒂的库比雪夫氮肥厂。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0448441.d.html</link>
-            <guid>5245688</guid>
-            <pubDate>Sun, 29 Nov 2026 11:27:30 GMT</pubDate>
+            <title><![CDATA[美国总统特朗普：（有关伊朗在战争期间获得星链访问权限的报道）有可能。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-11-30/detail-inkamzvs3749209.d.html</link>
+            <guid>5246032</guid>
+            <pubDate>Sun, 29 Nov 2026 21:39:02 GMT</pubDate>
         </item>
     </channel>
 </rss>
