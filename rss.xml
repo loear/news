@@ -4,399 +4,464 @@
         <title>全球实时新闻资讯</title>
         <link>https://loear.github.io/news/</link>
         <description>全球实时新闻资讯</description>
-        <lastBuildDate>Thu, 31 Dec 2026 17:49:28 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 23:26:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>sina news feed generator</generator>
         <language>zh-CN</language>
         <atom:link href="https://loear.github.io/news/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[市场消息：白宫解雇美国国务院政治任命官员，因其陪同批评伊朗战争的前特朗普政府官员出席活动。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafeu4587733.d.html</link>
-            <guid>5314096</guid>
-            <pubDate>Thu, 31 Dec 2026 17:47:17 GMT</pubDate>
+            <title><![CDATA[【美规划委员会跨年夜投票批准特朗普在华盛顿兴建锦标赛级高尔夫球场】据报道，当地时间2026年12月31日，由美国总统特朗普任命人员及盟友占多数的国家首都规划委员会（NCPC）在经过近5小时的公众反对听证后，以7票赞成、4票反对的结果，批准了华盛顿东波托马克公园高尔夫球场（East Potomac Golf Links）的改建方案。该项目计划将这座拥有百年历史、深受当地市民欢迎的36洞平价公共球场及周边休闲区整合改建为一座可举办职业巡回赛（PGA）的18洞世界级锦标赛球场，预计初步联邦支出约5000万美元（另含预计3.5亿至5亿美元的防波堤重建等配套费用）。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhawan4348981.d.html</link>
+            <guid>5314245</guid>
+            <pubDate>Thu, 31 Dec 2026 23:25:33 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【黑客入侵Datadog系统，获取合作方数据】据一份安全通知，这家企业软件公司周三发给一家合作网络企业的文件显示，本周早些时候，有未授权人员侵入Datadog系统并获取敏感信息。这家合作企业属于Datadog生态，负责转售或对接Datadog产品。通知告知对方，入侵者利用存储在Datadog系统内的应用密钥，获取了该合作方的机构资料与配置、姓名和邮箱等用户信息，以及应用程序接口密钥。通知称，Datadog已经切断入侵者在出事系统中的访问权限，并封锁相关IP地址。Datadog暂未发现入侵者改动任何账户的证据。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafeu4584244.d.html</link>
-            <guid>5314095</guid>
-            <pubDate>Thu, 31 Dec 2026 17:38:43 GMT</pubDate>
+            <title><![CDATA[【美国国务院称刚果（金）与卢旺达支持的叛军将停火一个月】根据美国国务院发布的一份双方联合声明，刚果民主共和国与“国家重建阵线”（Front for the Refoundation of the Nation）同意在所有活跃战线上实行长达一个月的人道主义停火。声明称，停火将于12月31日刚果（金）东部时间22:00生效。 声明表示，经双方同意，停火期限可以延长。根据声明，提供人道主义援助也是该协议的一部分。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhawas0554054.d.html</link>
+            <guid>5314244</guid>
+            <pubDate>Thu, 31 Dec 2026 23:23:11 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[企业软件公司Datadog系统遭黑客入侵，合作伙伴组织信息及API密钥遭窃取。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafew0209523.d.html</link>
-            <guid>5314094</guid>
-            <pubDate>Thu, 31 Dec 2026 17:36:49 GMT</pubDate>
+            <title><![CDATA[【经济日报：绷紧依法收费这根弦，管住向企业乱伸手的冲动】2027年1月1日，《涉企收费违法行为处理办法》（以下简称《办法》）正式施行。作为我国首部系统规范涉企收费违法行为的部门规章，《办法》直面这一长期困扰经营主体的沉疴，列清单、划红线、明罚则，让涉企收费从“糊涂账”变成“明白账”。乱收费之害，不止于多收一笔钱。它加重企业负担，挤占本可用于生产经营的资金，影响发展预期；破坏公平竞争，使企业把精力和资源消耗在应付关系上，而不是技术创新和提质增效；损害政府公信力和营商环境，让惠企政策在末端打折扣；还助长了“借权收费”“借势收费”，侵蚀全国统一大市场的规则基础。特别是在有效需求不足、企业生产经营承压的背景下，这类不确定性会进一步压制扩产、用工和创新意愿，甚至干扰宏观调控信号的准确传导。当前地方财政收支平衡压力加大，更要绷紧依法收费这根弦，依靠刚性制度管住向企业乱伸手的冲动。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhawak8499268.d.html</link>
+            <guid>5314243</guid>
+            <pubDate>Thu, 31 Dec 2026 23:21:39 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[乌克兰总统泽连斯基解除苏哈切夫的国家调查局局长职务。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafeu4583334.d.html</link>
-            <guid>5314093</guid>
-            <pubDate>Thu, 31 Dec 2026 17:36:31 GMT</pubDate>
+            <title><![CDATA[【2026年上海机场全年旅客吞吐量超1.39亿人次，创历史新高】2026年12月31日23时59分，随着MU6478航班降落浦东机场，上海机场完成2026年运输保障任务。2027年1月1日，记者从上海机场集团获悉，2026年上海机场全年进出港航班量达到85万架次，同比增长1.6%；旅客吞吐量超过1.39亿人次，同比增长3.2%；货邮吞吐量突破510万吨，同比增长13%，三大生产运输指标再创历史新高。（澎湃新闻）]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhawas0552366.d.html</link>
+            <guid>5314242</guid>
+            <pubDate>Thu, 31 Dec 2026 23:20:26 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[独立电影制片公司A24收购洛杉矶Los Feliz 3影院。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafes8730859.d.html</link>
-            <guid>5314090</guid>
-            <pubDate>Thu, 31 Dec 2026 17:26:33 GMT</pubDate>
+            <title><![CDATA[【中国使馆确认在古巴中国同胞均安全】 中国驻古巴大使华昕12月31日说，截至目前所有在古中国同胞均安全无虞。华昕在中国驻古巴大使馆当天召开的记者会上表示，中国驻古巴使馆高度重视在古中国公民安全，已第一时间发布领事提醒。使馆再次提醒在古中国公民密切关注形势、加强自身防范，及时查看使馆官网和微信公众号最新消息。出现紧急情况，拨打使馆24小时领事保护与协助电话或外交部全球领事保护与服务应急热线。华昕说，中方反对美国任意对古巴使用武力，支持古巴捍卫国家的主权和尊严。美方应立即停止对古巴军事行动，停止一切形式胁迫施压，避免将局势推向更加危险的境地。（新华社）]]></title>
+            <guid>5314240</guid>
+            <pubDate>Thu, 31 Dec 2026 23:15:04 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[彭博美元现货指数升至2025年3月以来最高水平。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafeu4575524.d.html</link>
-            <guid>5314089</guid>
-            <pubDate>Thu, 31 Dec 2026 17:20:16 GMT</pubDate>
+            <title><![CDATA[【习近平主席二〇二七年新年贺词引发热烈反响】新年前夕，国家主席习近平发表了二〇二七年新年贺词。习主席的讲话温暖人心，令人鼓舞。大家表示，新的一年将坚定信心，接续奋斗，在新征程上书写更加精彩的中国故事。（央视）]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhawan4339391.d.html</link>
+            <guid>5314236</guid>
+            <pubDate>Thu, 31 Dec 2026 23:10:50 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【特朗普政府阻止美国明尼苏达州起诉石油巨头的努力失败】美国司法部（DOJ）试图阻止明尼苏达州针对埃克森美孚等石油巨头提起的气候欺骗诉讼的努力宣告失败。明尼苏达州联邦地区法院法官尼尔森（Susan Richard Nelson）裁定，司法部未能证明存在“实际或迫在眉睫”的损害，且其关于该州诉讼可能导致化石燃料行业破产的理论过于“投机”。尼尔森法官批准了明尼苏达州驳回起诉的动议，允许该州诉讼继续进行。明尼苏达州总检察长埃里森（Keith Ellison）表示，将继续追究石油巨头的责任。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafew0201387.d.html</link>
-            <guid>5314088</guid>
-            <pubDate>Thu, 31 Dec 2026 17:19:44 GMT</pubDate>
+            <title><![CDATA[全日空：1日因恶劣天气取消29个国内航班，约1400人受到影响。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhawak8491191.d.html</link>
+            <guid>5314235</guid>
+            <pubDate>Thu, 31 Dec 2026 23:09:20 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[伊朗革命卫队：从今天早晨开始至今，四艘涉嫌在霍尔木兹海峡进行船对船石油转运和走私的油轮发生了爆炸和火灾。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafey0780250.d.html</link>
-            <guid>5314086</guid>
-            <pubDate>Thu, 31 Dec 2026 17:15:00 GMT</pubDate>
+            <title><![CDATA[【卡尼称美国新关税措施“完全毫无道理”】加拿大总理马克·卡尼在社交平台 X 上发帖称，美国针对加拿大制造的汽车及汽车零部件征收的新关税“完全毫无道理，且直接违反了美国在《美墨加协定》（USMCA）下的义务”。他表示：“这些新关税一旦实施，将损害整个北美汽车产业。”卡尼补充称，这些关税“基于错误的事实”。他说：“尽管加拿大曾多次提议达成一项互利共赢的新贸易协定，且这一前景原本存在，但美方依然宣布了这一决定。”加拿大正在仔细评估这些新关税，如果美方付诸实施，加方“将毫不犹豫地采取适当行动，保护加拿大工人和企业”。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhawak8490615.d.html</link>
+            <guid>5314234</guid>
+            <pubDate>Thu, 31 Dec 2026 23:08:26 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Kiniksa Pharmaceuticals跌幅扩大至8.6%。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafeu4573280.d.html</link>
-            <guid>5314085</guid>
-            <pubDate>Thu, 31 Dec 2026 17:14:25 GMT</pubDate>
+            <title><![CDATA[除了头版内容，今天《人民日报》涉及财经的主要内容还包括：
+1、李强主持召开国务院常务会议 部署“两重”建设有关工作，听取安全生产治本攻坚三年行动收官情况汇报，研究新就业群体参加社会保险有关工作，听取深化供销合作社综合改革情况汇报
+2、李强签署国务院令 公布《国务院关于修改和废止部分行政法规的决定》
+3、十四届全国人大常委会第二十六次会议在京闭幕 表决通过金融法、新修订的银行业监督管理法等 决定任命巴特尔为自然资源部部长 习近平签署主席令 决定十四届全国人大五次会议2027年3月5日在北京召开 赵乐际主持会议
+4、十四届全国人大常委会举行第七十九次委员长会议 决定将金融法草案等交付常委会会议表决 赵乐际主持会议
+5、全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定（2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过）
+6、国务院办公厅印发《关于开展第三次全国污染源普查的通知》
+7、做动荡世界的稳定力量。]]></title>
+            <guid>5314233</guid>
+            <pubDate>Thu, 31 Dec 2026 23:07:26 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹】央视记者当地时间12月31日获悉，据三名熟悉美国情报评估结果的消息人士称，美国情报机构尚未发现证据表明古巴正在研发能够打击美国本土的导弹，相关情报评估并不支持美国总统特朗普此前的说法。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafew0198543.d.html</link>
-            <guid>5314084</guid>
-            <pubDate>Thu, 31 Dec 2026 17:12:34 GMT</pubDate>
+            <title><![CDATA[【加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若实施将毫不犹豫采取适当行动】针对美国宣布计划将对加拿大汽车及核心零部件的关税提高至35%，加拿大总理马克·卡尼发表声明称：“这些关税举措毫无正当理由，且直接违反了美国在《美墨加协定》（CUSMA）下所承担的义务。如果付诸实施，这些新关税将损害整个北美汽车行业——该行业直接雇用了加拿大12.5万名工人、墨西哥80万名工人以及美国100万名工人。”卡尼指出，美国的关税行动建立在错误的事实基础之上，“加拿大对美国并不存在900亿美元的贸易顺差。事实上，美国在制成品领域对加拿大享有560亿加元的贸易顺差。”同时，“加拿大是美国汽车的全球头号客户，我们购买的美国汽车和卡车数量超过了德国、日本、英国、法国、韩国、澳大利亚和墨西哥的总和。这些关税将扰乱供应链、推高成本并削弱竞争力，最终损害美国制造商、供应商、工人和家庭的利益。”卡尼表示：“加拿大正在审慎评估这些新的美国关税；如果美方正式实施，我们将毫不犹豫地采取适当行动，保护加拿大的工人和企业。”此外，卡尼强调，加拿大自去年初以来私营部门已创造超25万个就业岗位，外国直接投资达二十年来最高点，非美出口额创40多年来新高，“我们的首要工作重心仍将是增强国内实力和实现海外伙伴关系多元化。”]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0093599.d.html</link>
+            <guid>5314231</guid>
+            <pubDate>Thu, 31 Dec 2026 23:06:38 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【哥伦比亚军队遭无人机袭击 致2死2伤】当地时间12月31日，哥伦比亚军方通报说，该国西北部安蒂奥基亚省塞哥维亚市农村地区当天发生一起针对军队的无人机袭击，造成2名军人死亡、2名军人受伤。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafew0196149.d.html</link>
-            <guid>5314082</guid>
-            <pubDate>Thu, 31 Dec 2026 17:07:48 GMT</pubDate>
+            <title><![CDATA[卡尼：将毫不犹豫地采取适当行动。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0091356.d.html</link>
+            <guid>5314230</guid>
+            <pubDate>Thu, 31 Dec 2026 23:02:48 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[亚马逊LEO：将于1月7日与SpaceX(SPCX.O)合作，利用“猎鹰9号”火箭发射24颗卫星。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafew0195504.d.html</link>
-            <guid>5314081</guid>
-            <pubDate>Thu, 31 Dec 2026 17:06:07 GMT</pubDate>
+            <title><![CDATA[卡尼：加拿大正在认真审查这些关税。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8618068.d.html</link>
+            <guid>5314229</guid>
+            <pubDate>Thu, 31 Dec 2026 23:02:42 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[印度国家支付公司（NPCI）将统一支付接口（UPI）第三方应用提供商遵守交易量上限规则的期限延长一年，至2027年12月31日。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafes8721223.d.html</link>
-            <guid>5314080</guid>
-            <pubDate>Thu, 31 Dec 2026 17:03:46 GMT</pubDate>
+            <title><![CDATA[加拿大总理卡尼：加拿大正在仔细评估美国的新关税，如果这些关税付诸实施，加拿大将毫不犹豫地采取适当行动，保护加拿大工人和企业。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4464177.d.html</link>
+            <guid>5314228</guid>
+            <pubDate>Thu, 31 Dec 2026 23:01:18 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[房地美：截至12月31日当周，美国30年期固定利率抵押贷款平均利率为7.25%，而前一周为7.21%。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafey0772836.d.html</link>
-            <guid>5314079</guid>
-            <pubDate>Thu, 31 Dec 2026 17:00:35 GMT</pubDate>
+            <title><![CDATA[加拿大总理卡尼：关税将损害北美汽车业。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8616875.d.html</link>
+            <guid>5314227</guid>
+            <pubDate>Thu, 31 Dec 2026 23:01:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[沙特阿拉伯11月净外国资产1.636万亿沙特里亚尔。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafey0766358.d.html</link>
-            <guid>5314075</guid>
-            <pubDate>Thu, 31 Dec 2026 16:50:09 GMT</pubDate>
+            <title><![CDATA[加拿大总理卡尼：关税行动完全没有正当理由，直接违反了美国在《美加墨协定》下承担的义务。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4463737.d.html</link>
+            <guid>5314226</guid>
+            <pubDate>Thu, 31 Dec 2026 23:00:38 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【欧股主要指数多数收涨】欧股主要指数多数收涨，英国富时100指数涨0.05%，法国CAC40指数跌0.32%，德国DAX30指数涨0.35%，富时意大利MIB指数涨0.19%。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafew0181807.d.html</link>
-            <guid>5314073</guid>
-            <pubDate>Thu, 31 Dec 2026 16:41:43 GMT</pubDate>
+            <title><![CDATA[【伊朗称捣毁一涉摩萨德武器走私网络】据伊朗伊斯兰共和国广播电视台12月31日报道，伊朗情报部门捣毁一个与以色列情报和特勤局（摩萨德）有关联的武器走私网络，逮捕该网络全部18名成员。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0081983.d.html</link>
+            <guid>5314223</guid>
+            <pubDate>Thu, 31 Dec 2026 22:45:30 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【古巴军警在哈瓦那部署武装军用车辆 加强新年安保】当地时间12月31日，古巴军警部门在首都哈瓦那革命广场以及该市西部多个街区部署武装军用车辆。据执勤警察介绍，部署从30日晚开始，以加强新年期间的防卫安保力量。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafey0761675.d.html</link>
-            <guid>5314072</guid>
-            <pubDate>Thu, 31 Dec 2026 16:40:00 GMT</pubDate>
+            <title><![CDATA[美国方面表示，刚果与卢旺达支持的叛军同意暂停一个月。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0081122.d.html</link>
+            <guid>5314222</guid>
+            <pubDate>Thu, 31 Dec 2026 22:44:12 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[欧洲STOXX 600指数初步收跌0.05%，报662.68点。欧元区STOXX 50指数收跌0.17%，报6300.81点。富时泛欧绩优300指数初步收跌0.02%，报2639.30点。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafes8705264.d.html</link>
-            <guid>5314070</guid>
-            <pubDate>Thu, 31 Dec 2026 16:33:56 GMT</pubDate>
+            <title><![CDATA[Vortexa追踪油轮的数据显示：加拿大东部12月石油出口均值下滑至26.8万桶/日，创2025年4月份以来新低，之前一个月出口39.5万桶/日。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0074576.d.html</link>
+            <guid>5314221</guid>
+            <pubDate>Thu, 31 Dec 2026 22:34:54 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[以色列总理办公室：以色列总理埃森科特分别与荷兰、立陶宛总理通话，商讨深化双边及能源合作。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafey0758595.d.html</link>
-            <guid>5314069</guid>
-            <pubDate>Thu, 31 Dec 2026 16:32:20 GMT</pubDate>
+            <title><![CDATA[俄亥俄州总检察长表示，诺福克南方公司达成1.6亿美元和解协议，以解决2023年俄亥俄州火车脱轨事故造成的健康和环境问题。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8600357.d.html</link>
+            <guid>5314220</guid>
+            <pubDate>Thu, 31 Dec 2026 22:33:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[牙买加第三季度GDP环比增长0.3%。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafew0177339.d.html</link>
-            <guid>5314068</guid>
-            <pubDate>Thu, 31 Dec 2026 16:31:02 GMT</pubDate>
+            <title><![CDATA[美国欧洲司令部：在世界迎接新年之际，我们仍乐观地认为，此次停火将为士兵、家庭和平民提供喘息之机。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8599946.d.html</link>
+            <guid>5314219</guid>
+            <pubDate>Thu, 31 Dec 2026 22:32:16 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[英国电信（BT）将允许用户从英国电话亭免费拨打电话。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafey0753496.d.html</link>
-            <guid>5314067</guid>
-            <pubDate>Thu, 31 Dec 2026 16:21:17 GMT</pubDate>
+            <title><![CDATA[美国欧洲司令部：虽然未报告远程打击，但监测机制报告称接触线沿线出现间歇性活动。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0073101.d.html</link>
+            <guid>5314218</guid>
+            <pubDate>Thu, 31 Dec 2026 22:32:09 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【2026年贺岁档电影票房超19亿元】网络平台数据显示，截至12月31日，2026年贺岁档电影票房超19亿元。贺岁档集结多部中外影片，其中10余部影片31日上映，不少观众选择在观影中迎来新的一年。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhafeu4546554.d.html</link>
-            <guid>5314066</guid>
-            <pubDate>Thu, 31 Dec 2026 16:20:39 GMT</pubDate>
+            <title><![CDATA[美国欧洲司令部：预计双方都将遵守停火协议。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4446962.d.html</link>
+            <guid>5314217</guid>
+            <pubDate>Thu, 31 Dec 2026 22:32:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[维斯塔斯在拉丁美洲项目中新增618兆瓦订单。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkfzywu8827376.d.html</link>
-            <guid>5314065</guid>
-            <pubDate>Thu, 31 Dec 2026 16:14:56 GMT</pubDate>
+            <title><![CDATA[美国欧洲司令部声明：俄罗斯与乌克兰之间的新年停火仍然有效。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8599703.d.html</link>
+            <guid>5314216</guid>
+            <pubDate>Thu, 31 Dec 2026 22:31:51 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【“百万元”CAR-T抗癌药首张医保处方在上海瑞金医院开出】1月1日，新版国家医保目录正式执行后，全国首张CAR-T抗癌药瑞基奥仑赛注射液医保处方已由上海交通大学医学院附属瑞金医院开出。（界面新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkfzywy0300053.d.html</link>
-            <guid>5314064</guid>
-            <pubDate>Thu, 31 Dec 2026 16:13:38 GMT</pubDate>
+            <title><![CDATA[【特朗普将对在美新建工厂的车企提供汽车进口关税优惠】美国总统唐纳德·特朗普宣布了一项计划，将对在美国新建工厂的全球汽车制造商提供较低的关税税率。在周四发布的一项行政命令中，特朗普授权商务部长实质上建立一套配额制度，允许企业以较低税率进口固定数量的车辆，该数量须“与项目预期带来的美国年产能净增量相当”。这一构想早在10月就已作为大众汽车在美国佐治亚州新建奥迪工厂计划的一部分有所透露。当时尚不清楚，美国政府将如何设计这项用以换取建厂承诺的激励措施。税率要么是通行的10%，符合《美墨加协定》规定的汽车则适用20%的税率。计入美国本土成分后，后一档税率通常实际上约为名义税率的一半，因此这两档新税率有些相近。根据该命令，符合条件的汽车制造商还可进口某些生产设备，而无需缴纳特朗普对钢铁和铝等其他行业广泛征收的关税。特朗普周四还宣布调整对加拿大汽车的关税，将名义税率从25%上调至35%。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4446775.d.html</link>
+            <guid>5314215</guid>
+            <pubDate>Thu, 31 Dec 2026 22:31:43 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国联邦通信委员会授权Starcloud运营8.8万个轨道数据中心。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkfzyww4673840.d.html</link>
-            <guid>5314063</guid>
-            <pubDate>Thu, 31 Dec 2026 16:13:23 GMT</pubDate>
+            <title><![CDATA[哥伦比亚将于1月1日将汽油价格上调10.8%，柴油价格上调2.8%。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0651931.d.html</link>
+            <guid>5314214</guid>
+            <pubDate>Thu, 31 Dec 2026 22:29:05 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国联邦通信委员会批准第二批太空数据中心。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkfzyww4673604.d.html</link>
-            <guid>5314061</guid>
-            <pubDate>Thu, 31 Dec 2026 16:12:50 GMT</pubDate>
+            <title><![CDATA[美国能源信息署：10月份美国石油总需求环比下降0.2%，即每日减少3.9万桶，降至每日2057万桶，9月份为每日2061万桶。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4444758.d.html</link>
+            <guid>5314213</guid>
+            <pubDate>Thu, 31 Dec 2026 22:28:10 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[赞比亚将从1月1日起将柴油价格下调7.3%。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkfzyxa0876449.d.html</link>
-            <guid>5314059</guid>
-            <pubDate>Thu, 31 Dec 2026 16:04:42 GMT</pubDate>
+            <title><![CDATA[美国能源信息署（EIA）数据显示，美国10月馏分油需求较9月的382万桶/日上升4.6%，即增加17.7万桶/日，至约400万桶/日。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0650269.d.html</link>
+            <guid>5314212</guid>
+            <pubDate>Thu, 31 Dec 2026 22:26:10 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[香料航空继续寻求最高550亿印度卢比的融资。]]></title>
-            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkfzyxa0876363.d.html</link>
-            <guid>5314058</guid>
-            <pubDate>Thu, 31 Dec 2026 16:04:30 GMT</pubDate>
+            <title><![CDATA[美国能源信息署（EIA）数据显示，美国10月汽油需求下降2.06%，即每日减少18.4万桶，至每日872万桶，9月为每日890万桶。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0068503.d.html</link>
+            <guid>5314211</guid>
+            <pubDate>Thu, 31 Dec 2026 22:24:28 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[印度进一步将棉花进口关税豁免期限延长至2027年6月30日。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0292364.d.html</link>
-            <guid>5314054</guid>
-            <pubDate>Thu, 31 Dec 2026 15:57:01 GMT</pubDate>
+            <title><![CDATA[市场消息：人工智能实验室根据白宫协议聘请外部安全审计机构。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0648472.d.html</link>
+            <guid>5314210</guid>
+            <pubDate>Thu, 31 Dec 2026 22:23:26 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【普京新年感谢民众团结一致】俄罗斯总统普京12月31日在致俄民众的新年贺词中感谢俄罗斯人民团结一致、从容应对时代挑战、捍卫国家利益。据塔斯社报道，普京在克里姆林宫发表了2027年新年贺词。他说：“爱国情怀、团结精神、对祖国和先辈的自豪感，无论过去和现在都是我们最重要的传承、文化基因和国家主权的基础。”普京还说，在新年之夜感受到的不仅是亲友的关怀体贴，还有俄罗斯全体人民的团结一心。只有齐心协力，才能把规划变为现实。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0868860.d.html</link>
-            <guid>5314053</guid>
-            <pubDate>Thu, 31 Dec 2026 15:47:35 GMT</pubDate>
+            <title><![CDATA[美国能源信息署：10月份美国天然气凝析液产量减少11.4万桶/日，降至806万桶/日，9月份为817万桶/日。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4440836.d.html</link>
+            <guid>5314209</guid>
+            <pubDate>Thu, 31 Dec 2026 22:21:56 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[肯尼亚第三季度GDP同比增长4.9%。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0866941.d.html</link>
-            <guid>5314051</guid>
-            <pubDate>Thu, 31 Dec 2026 15:44:12 GMT</pubDate>
+            <title><![CDATA[【美国俄亥俄州长将未来数据中心的销售税减免额度砍掉一半】美国俄亥俄州州长德瓦恩（Mike DeWine）签署法案HB 176，将未来数据中心的最高销售税和使用税豁免额度削减一半，并自动适用于相关项目。该法案还将地方财产税减免上限设定为物业增值部分的50%，并将部分数据中心销售税收入拨入专项基金，为房主提供每年150美元的财产税抵免。在12月31日的新闻发布会上，德瓦恩称该法案为“进行中的工作”，而批评者表示，这削弱了候任州长阿克顿（Amy Acton）遏制“失控的长期税收激励”措施的能力。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4440535.d.html</link>
+            <guid>5314208</guid>
+            <pubDate>Thu, 31 Dec 2026 22:21:25 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【西藏城乡历史文化遗产保护提升工程累计投入9.78亿元】记者从西藏自治区人民政府新闻办公室31日举行的“西藏自治区城乡历史文化保护传承情况新闻发布会”上获悉，“十四五”以来，西藏累计投入资金9.78亿元，实施城乡历史文化遗产保护提升工程，历史文化遗产保护取得积极成效。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0865268.d.html</link>
-            <guid>5314050</guid>
-            <pubDate>Thu, 31 Dec 2026 15:41:07 GMT</pubDate>
+            <title><![CDATA[美国能源信息署：10月份美国汽油出口量升至每日86.7万桶，9月份为每日81.8万桶。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0645954.d.html</link>
+            <guid>5314206</guid>
+            <pubDate>Thu, 31 Dec 2026 22:19:01 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[摩洛哥1月至11月贸易逆差为4134亿迪拉姆，同比增长26.4%。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0282991.d.html</link>
-            <guid>5314049</guid>
-            <pubDate>Thu, 31 Dec 2026 15:38:02 GMT</pubDate>
+            <title><![CDATA[美国能源信息署：10月份美国馏分油出口降至每日138万桶，9月份为每日153万桶。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4438909.d.html</link>
+            <guid>5314205</guid>
+            <pubDate>Thu, 31 Dec 2026 22:18:17 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【古巴副外长：内政问题不应成为美古双边讨论的议题】当地时间12月31日，古巴副外长德科西奥在社交媒体上发文表示，古巴和美国各自的政治制度、宪法及政府体制等内政问题，不应成为两国双边讨论的议题。此前，美国总统特朗普称，美方正与古巴方面频繁接触。德科西奥30日在社交媒体上表示，美古双方存在沟通，但目前并未开展谈判，也没有建立正式的对话机制。古方愿通过对话解决两国分歧。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4650647.d.html</link>
-            <guid>5314043</guid>
-            <pubDate>Thu, 31 Dec 2026 15:26:22 GMT</pubDate>
+            <title><![CDATA[美国能源信息署数据显示，10月份美国成品油出口总量降至每日362万桶，9月份为每日369万桶。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0064569.d.html</link>
+            <guid>5314204</guid>
+            <pubDate>Thu, 31 Dec 2026 22:17:27 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[加密货币恐惧与贪婪指数报19/100，处于极度恐惧区间。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0856267.d.html</link>
-            <guid>5314042</guid>
-            <pubDate>Thu, 31 Dec 2026 15:24:05 GMT</pubDate>
+            <title><![CDATA[美国能源信息署：9月石油产量下修6.2万桶/日至1392.9万桶/日。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8590100.d.html</link>
+            <guid>5314202</guid>
+            <pubDate>Thu, 31 Dec 2026 22:15:02 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特结束讲话。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0852610.d.html</link>
-            <guid>5314040</guid>
-            <pubDate>Thu, 31 Dec 2026 15:16:18 GMT</pubDate>
+            <title><![CDATA[美国能源信息署数据显示，10月份美国原油产量下降28.8万桶/日至1364万桶/日，9月份修正后为1392.9万桶/日。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8589721.d.html</link>
+            <guid>5314201</guid>
+            <pubDate>Thu, 31 Dec 2026 22:14:20 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特表示，首席执行官们对网络安全的主要担忧似乎是成本问题。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4645491.d.html</link>
-            <guid>5314039</guid>
-            <pubDate>Thu, 31 Dec 2026 15:15:23 GMT</pubDate>
+            <title><![CDATA[【特朗普宣布任命李·泽尔丁为美国常驻联合国代理代表】当地时间12月31日，美国总统特朗普宣布任命李·泽尔丁为美国常驻联合国代理代表。特朗普在社交媒体平台“真实社交”上发文称，李·泽尔丁在担任美国国家环境保护局局长的同时，将即刻出任美国常驻联合国代理代表。此前，特朗普于2026年12月4日宣布，美国常驻联合国代表迈克尔·华尔兹将从2027年1月1日起担任白宫新闻秘书。泽尔丁自2025年1月起担任美国国家环境保护局第17任局长。（央视新闻）]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8585932.d.html</link>
+            <guid>5314200</guid>
+            <pubDate>Thu, 31 Dec 2026 22:07:37 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[白宫国家经济委员会主任哈塞特：目前的风险似乎低于Mythos首次构成风险时。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4645092.d.html</link>
-            <guid>5314038</guid>
-            <pubDate>Thu, 31 Dec 2026 15:14:39 GMT</pubDate>
+            <title><![CDATA[墨西哥比索2026年全年对美元贬值10%，收于1美元兑20.0140比索。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0637171.d.html</link>
+            <guid>5314198</guid>
+            <pubDate>Thu, 31 Dec 2026 22:02:31 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[哈塞特表示，我们建议转向后量子加密技术。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0851303.d.html</link>
-            <guid>5314037</guid>
-            <pubDate>Thu, 31 Dec 2026 15:13:38 GMT</pubDate>
+            <title><![CDATA[Skydance因HBO Max和Paramount+面临专利诉讼。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0633418.d.html</link>
+            <guid>5314196</guid>
+            <pubDate>Thu, 31 Dec 2026 21:52:30 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【伊朗媒体：小学遇袭案所涉9名美军指挥官身份公布】据12月31日报道，伊朗方面公布了米纳卜小学遇袭案所涉9名美军指挥官的身份，并已采取司法措施，拟将这9人纳入案件审理。报道说，美军袭击米纳卜小学后，遇难者家属向德黑兰一家法院提起民事诉讼，要求相关责任方承担民事责任并赔偿损失。伊朗司法部门律师中心负责人哈桑·阿卜杜利安普尔说，在该案庭审中，9名涉案美军指挥官的姓名和职务已公布。他在庭审中代表原告方请求法院追加这9人为诉讼当事人，并审查他们是否应承担责任。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4643887.d.html</link>
-            <guid>5314036</guid>
-            <pubDate>Thu, 31 Dec 2026 15:12:24 GMT</pubDate>
+            <title><![CDATA[市场消息：Meta与得克萨斯州就剑桥分析相关案件达成和解，和解金额为1.5亿美元。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8578389.d.html</link>
+            <guid>5314193</guid>
+            <pubDate>Thu, 31 Dec 2026 21:49:18 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【三家商业航天企业同日恢复科创板IPO审核 齐指2029年盈利】2026年12月31日，上交所官网显示，蓝箭航天、中科宇航、微纳星空三家商业航天企业同日更新财务资料，审核状态由“中止”恢复为“已问询”。记者注意到，三家公司均将财务数据更新至2026年6月末，上半年全部处于亏损状态，但在招股书中一致将盈利时间锚定在2029年：蓝箭航天预计最早2029年实现合并报表盈利，中科宇航与微纳星空则在乐观和中性假设下同样指向2029年。两家火箭企业蓝箭航天、中科宇航分别拟募资75亿元和41.8亿元，卫星制造企业微纳星空拟募资50亿元，三家合计募资规模达166.8亿元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4640587.d.html</link>
-            <guid>5314032</guid>
-            <pubDate>Thu, 31 Dec 2026 15:07:18 GMT</pubDate>
+            <title><![CDATA[乌克兰总统泽连斯基表示，乌克兰正与美国谈判，以接收100架F-16战机。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0631280.d.html</link>
+            <guid>5314192</guid>
+            <pubDate>Thu, 31 Dec 2026 21:46:29 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Evercore ISI分析师Sarah Bianchi点评特朗普铜关税：鉴于我们此前已经看到市场为预期中的关税进行了大量囤货，因此政府在关税生效前给出如此短暂的通知期也就不足为奇了。美国最初暂缓征收关税，是为了观察国内精炼产能是否能够替代进口。尽管几乎没有证据表明这种国内产能有所改善，但政府仍在推进这一措施。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywu8792627.d.html</link>
-            <guid>5314029</guid>
-            <pubDate>Thu, 31 Dec 2026 15:05:46 GMT</pubDate>
+            <title><![CDATA[马斯克：重要的是，Grok 5并未因协助你开展AI/SI工作而被削弱，且在这方面位居全球第一。正如特斯拉将其所有专利开源、SpaceX发射甚至直接竞争的卫星星座一样，我们相信要帮助所在领域的其他人。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8575095.d.html</link>
+            <guid>5314190</guid>
+            <pubDate>Thu, 31 Dec 2026 21:41:38 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[OPC Energy：CPV赢得约11年期合同，涉及2.1吉瓦Shay电厂。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0845782.d.html</link>
-            <guid>5314028</guid>
-            <pubDate>Thu, 31 Dec 2026 15:04:39 GMT</pubDate>
+            <title><![CDATA[白宫：对于符合美墨加协定优惠待遇条件的加拿大乘用车和核心汽车零部件，关税仅适用于车辆或零部件中非美国产内容的价值。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8573802.d.html</link>
+            <guid>5314189</guid>
+            <pubDate>Thu, 31 Dec 2026 21:39:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[OPC Energy的美国子公司与一家超大规模云服务商签署容量协议。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0264686.d.html</link>
-            <guid>5314027</guid>
-            <pubDate>Thu, 31 Dec 2026 15:03:58 GMT</pubDate>
+            <title><![CDATA[【挪威将担任2027年欧安组织轮值主席国】挪威外交部12月31日发表声明说，欧洲安全与合作组织（欧安组织）57个成员国当天达成共识，同意由挪威担任2027年轮值主席国。声明说，挪威将于2027年1月1日正式接任欧安组织轮值主席国，挪威外交大臣艾德将担任该组织轮值主席。阿塞拜疆、奥地利和亚美尼亚将分别担任2028年、2029年和2030年该组织轮值主席国。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8569615.d.html</link>
+            <guid>5314186</guid>
+            <pubDate>Thu, 31 Dec 2026 21:31:11 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【国家知识产权局印发《知识产权代理业务互联网营销行为规范指引》】《指引》共六章二十四条，围绕资质要求、行为规范、监测处置、审核管理等方面，对知识产权代理业务互联网营销行为规范作出全面规定。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0264643.d.html</link>
-            <guid>5314026</guid>
-            <pubDate>Thu, 31 Dec 2026 15:03:53 GMT</pubDate>
+            <title><![CDATA[SanDisk将于2027年1月28日公布2027财年第二季度业绩。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0622915.d.html</link>
+            <guid>5314185</guid>
+            <pubDate>Thu, 31 Dec 2026 21:30:16 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【小鹏汇天回应裁员传闻：网传“大规模裁员”说法不属实】针对网传裁员消息，小鹏汇天方面回应称，目前公司基于研发和适航进程进行跨平台、跨产品线的内部资源优化配置，并优先在公司内部进行人才流动，网传“大规模裁员”说法不属实，公司研发、适航等核心业务持续投入，主线持续推进。此前，有报道称，小鹏汇天正在进行一轮人员大调整，计划于2027年6月前分三批次裁员60%左右，涉及研发岗位。（每经网）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0844370.d.html</link>
-            <guid>5314023</guid>
-            <pubDate>Thu, 31 Dec 2026 15:02:13 GMT</pubDate>
+            <title><![CDATA[【厄瓜多尔多地将实行宵禁】12月31日，厄瓜多尔总统诺沃亚签署行政令，宣布自2027年1月4日至10日，在该国埃尔奥罗省、埃斯梅拉达斯省、瓜亚斯省、洛斯里奥斯省、马纳维省和圣埃伦娜省实施宵禁，宵禁时间为每日凌晨0时至5时。该行政令规定，因必要事由或紧急情况可予以豁免，同时明确宵禁措施不得影响与厄尔尼诺现象相关的紧急救援和应急处置工作。（央视）]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8568577.d.html</link>
+            <guid>5314184</guid>
+            <pubDate>Thu, 31 Dec 2026 21:29:11 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[市场消息：古巴首都哈瓦那的革命广场及哈瓦那西郊出现武装军用车辆。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0263454.d.html</link>
-            <guid>5314022</guid>
-            <pubDate>Thu, 31 Dec 2026 15:01:50 GMT</pubDate>
+            <title><![CDATA[美国总统特朗普将2027年12月31日设为汽车扩张承诺的最后期限。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4414449.d.html</link>
+            <guid>5314183</guid>
+            <pubDate>Thu, 31 Dec 2026 21:26:23 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【国际原子能机构：扎波罗热核电站附近遭袭 已致1死多伤】当地时间12月31日，国际原子能机构在发布的有关乌克兰局势的最新通报中表示，该机构获悉，30日发生在扎波罗热核电站附近的一起无人机袭击造成1名核电站员工死亡，另有数人受伤。国际原子能机构总干事格罗西再次呼吁俄乌双方确保军事活动不会危及核安全与核安保。他警告称，无论核设施是否成为蓄意攻击目标，核设施附近的军事活动都会增加因误判或失误引发核事故的风险。通报还称，扎波罗热核电站30日两次失去外部供电，期间均依靠应急柴油发电机维持供电。自俄乌冲突升级以来，该核电站已累计31次失去外部供电，其中超过半数发生在今年。此外，通报中提到，切尔诺贝利核电站30日下午也出现了持续数小时的外部供电中断。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywu8789861.d.html</link>
-            <guid>5314021</guid>
-            <pubDate>Thu, 31 Dec 2026 15:01:24 GMT</pubDate>
+            <title><![CDATA[美国总统特朗普将设立汽车投资激励计划。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0620201.d.html</link>
+            <guid>5314180</guid>
+            <pubDate>Thu, 31 Dec 2026 21:24:20 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[哥伦比亚11月城市失业率为8.2%；预估为8.2%。]]></title>
-            <guid>5314019</guid>
-            <pubDate>Thu, 31 Dec 2026 14:59:15 GMT</pubDate>
+            <title><![CDATA[美国总统特朗普将符合条件企业的汽车进口关税下调至10%。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0039447.d.html</link>
+            <guid>5314179</guid>
+            <pubDate>Thu, 31 Dec 2026 21:24:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[哥伦比亚11月全国失业率为8.2%。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywu8788810.d.html</link>
-            <guid>5314018</guid>
-            <pubDate>Thu, 31 Dec 2026 14:59:02 GMT</pubDate>
+            <title><![CDATA[美国总统特朗普未说明对加拿大加征关税的生效日期。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8565802.d.html</link>
+            <guid>5314178</guid>
+            <pubDate>Thu, 31 Dec 2026 21:23:13 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[ICICI银行称数字访问中断系技术故障所致。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0260956.d.html</link>
-            <guid>5314017</guid>
-            <pubDate>Thu, 31 Dec 2026 14:57:03 GMT</pubDate>
+            <title><![CDATA[受天气影响，原定于2027年元旦举行的加利福尼亚州玫瑰花车游行改期至1月2日星期六，这是该活动首次从元旦推迟。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0618635.d.html</link>
+            <guid>5314177</guid>
+            <pubDate>Thu, 31 Dec 2026 21:20:39 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[土耳其航空预计，收购欧洲航空股权的交易将于2027年完成。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0839969.d.html</link>
-            <guid>5314015</guid>
-            <pubDate>Thu, 31 Dec 2026 14:55:23 GMT</pubDate>
+            <title><![CDATA[白宫：经认定，对原产于加拿大的核心汽车零部件征收 35% 从价关税是必要且恰当的。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0618191.d.html</link>
+            <guid>5314176</guid>
+            <pubDate>Thu, 31 Dec 2026 21:19:44 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[巴基斯坦国家银行：截至2026年12月24日，巴基斯坦外汇流动性储备总额为278亿美元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywu8785506.d.html</link>
-            <guid>5314013</guid>
-            <pubDate>Thu, 31 Dec 2026 14:54:28 GMT</pubDate>
+            <title><![CDATA[白宫：认定有必要且适当将对加拿大产乘用车征收的从价关税提高至35%。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8564068.d.html</link>
+            <guid>5314175</guid>
+            <pubDate>Thu, 31 Dec 2026 21:19:19 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[截至2026年12月24日，巴基斯坦各银行持有的外汇储备净额为50.8亿美元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywu8785436.d.html</link>
-            <guid>5314012</guid>
-            <pubDate>Thu, 31 Dec 2026 14:54:22 GMT</pubDate>
+            <title><![CDATA[白宫：部长建议对加拿大产汽车征收 35% 关税。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0616481.d.html</link>
+            <guid>5314173</guid>
+            <pubDate>Thu, 31 Dec 2026 21:16:52 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【中国驻刚果（金）使馆紧急提醒：在南基伍省瓦伦古等地采金的中国公民立即撤离矿区】近期，刚果（金）东部安全形势持续恶化，政府军与反政府武装在多地激烈交火，无人机袭击、炮击等事件频发，部分矿区随时可能受到战火波及，在当地从事采金及相关活动的中国公民生命安全面临严重的威胁。2025年11月21日，南基伍省图宾比地区（Tubimbi）一金矿遭空袭，造成多人伤亡。为避免悲剧再次发生，中国驻刚果（金）使馆紧急提醒，仍在刚东地区从事采金及相关活动的中国公民，特别是身处南基伍省卡拉（Kala）、卡伦布（Karembo）、洛梅拉（Lomera）等矿区及周边地区的人员，务必立即停止作业，在确保安全的前提下迅速撤离！]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0256385.d.html</link>
-            <guid>5314009</guid>
-            <pubDate>Thu, 31 Dec 2026 14:51:05 GMT</pubDate>
+            <title><![CDATA[白宫公布涉及加拿大及汽车领域的行政措施，加强调整进口至美国的汽车及其零部件所采取的行动。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0035595.d.html</link>
+            <guid>5314172</guid>
+            <pubDate>Thu, 31 Dec 2026 21:16:29 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[古巴外交部副部长：似乎存在一种误解，认为古巴要求与美国政府讨论美国的政治制度、宪法和治理方式，却拒绝讨论古巴的。事实并非如此。两国的国内事务都不应列入双边讨论。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4629531.d.html</link>
-            <guid>5314008</guid>
-            <pubDate>Thu, 31 Dec 2026 14:49:55 GMT</pubDate>
+            <title><![CDATA[美国证监会文件显示，英特尔任命 Vishnu Gangaswamy Venkatesh 担任企业副总裁、首席会计官，自 2027 年 2 月 1 日起生效。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0032057.d.html</link>
+            <guid>5314171</guid>
+            <pubDate>Thu, 31 Dec 2026 21:09:13 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【2026年主动权益收益榜出炉，杨宗昌旗下易方达供给改革96.93%登顶】截至12月31日，杨宗昌管理的易方达供给改革以96.93%的年度收益位居2026年主动权益基金收益榜首位，同由其管理的易方达产业机遇以93.26%的收益位列第二。嘉实科技创新排名第三，2026年回报为62.81%，与冠军收益相差34.12个百分点。汇安趋势动力、华商改革创新、东方人工智能主题、诺安创新驱动、易方达积极成长、华商领先企业、财通资管消费精选年度收益分别为57.39%、54.31%、53.56%、52.08%、50.58%、50.12%、49.06%，依次位列第四至第十。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4628456.d.html</link>
-            <guid>5314007</guid>
-            <pubDate>Thu, 31 Dec 2026 14:48:31 GMT</pubDate>
+            <title><![CDATA[美国总统特朗普表示，李·泽尔丁将出任美国常驻联合国代理大使，即刻生效。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8557656.d.html</link>
+            <guid>5314170</guid>
+            <pubDate>Thu, 31 Dec 2026 21:06:29 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[印度将原棉进口关税豁免延长至6月底。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4627815.d.html</link>
-            <guid>5314006</guid>
-            <pubDate>Thu, 31 Dec 2026 14:47:41 GMT</pubDate>
+            <title><![CDATA[马斯克：拥有100万上下文窗口的Grok 5正在开发中，将在几天内发布。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0610003.d.html</link>
+            <guid>5314167</guid>
+            <pubDate>Thu, 31 Dec 2026 21:02:50 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【美国将对进口精炼铜征收15%关税，智利拟通过双边渠道向美方表达关切】智利外交部周四发表声明称，智利正评估美国自1月1日起对进口精炼铜征收15%关税的潜在影响。智利政府将通过双边渠道向美方表达关切，以维护本国出口商的利益，争取在美国市场维持具有竞争力的准入条件。智利是全球最大的铜生产国，也是美国的主要铜供应国之一。美国则是智利的重要出口市场。智利外交部表示，美方此举并非专门针对智利，也与智利国内政策决定无关。智利认为，加征关税不利于国际贸易发展，进一步加强贸易限制可能扰乱贸易流动、阻碍价值链整合，并影响各国间的经济合作。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyww4627668.d.html</link>
-            <guid>5314005</guid>
-            <pubDate>Thu, 31 Dec 2026 14:47:28 GMT</pubDate>
+            <title><![CDATA[【美国弗吉尼亚州因网络攻击宣布进入紧急状态】当地时间12月31日获悉，弗吉尼亚州成为美国本月第五个宣布进入紧急状态的州。在近期发生一系列针对弗吉尼亚州政府机构的网络攻击后，该州州长斯潘伯格于当日签署了一项行政命令。斯潘伯格在签署该命令时发表声明称：“我们州所面临的网络威胁，无论是在频率还是在复杂程度上都在不断增加，我们正以紧迫的态度采取应对措施。”（央视新闻）]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0028878.d.html</link>
+            <guid>5314166</guid>
+            <pubDate>Thu, 31 Dec 2026 21:01:48 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国非竞争性投标认购八周期国库券1295.8百万美元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywy0252113.d.html</link>
-            <guid>5314003</guid>
-            <pubDate>Thu, 31 Dec 2026 14:45:22 GMT</pubDate>
+            <title><![CDATA[【古巴国家主席：可通过相互尊重的对话处理古美矛盾】古巴国家主席迪亚斯-卡内尔12月31日说，古巴坚信可以通过相互尊重、严肃且负责任的对话处理同美国的矛盾。迪亚斯-卡内尔当天在社交媒体发文说，就古巴遭受的残酷侵略，多位外国政要近日与他沟通，向古巴表达了真诚声援。他向这些领导人表示，古美对话应以国际法为依据，不干涉古巴内政，不设先决条件，在平等的基础上进行。迪亚斯-卡内尔说，他还向这些领导人讲述了古巴人民在即将过去的一年里面临的巨大挑战，以及面对诸多困难和限制，古巴举国上下为依靠自身力量寻找出路所作努力。迪亚斯-卡内尔表示，古巴不是威胁，封锁才是威胁。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8554179.d.html</link>
+            <guid>5314160</guid>
+            <pubDate>Thu, 31 Dec 2026 20:56:04 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【盖蒂图片社重组计划获法院批准】12月31日，美国视觉内容服务商盖蒂图片社（Getty Images）发布公告称，特拉华州美国破产法院已批准其预先打包的重组计划，为公司于2027年1月初退出《破产法》第11章程序铺平道路。根据获批计划，盖蒂家族（Getty Family）与科赫股权发展公司（Koch Equity Development）将提供最高5.33亿美元的新股权投资，用于大幅削减盖蒂图片社未偿债务，并解决非经营性法律责任。公司表示，此次重组旨在增强财务状况，并为业务投资和长期增长提供更大灵活性。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0832588.d.html</link>
-            <guid>5314002</guid>
-            <pubDate>Thu, 31 Dec 2026 14:45:10 GMT</pubDate>
+            <title><![CDATA[沙特领导的联军表示，已拦截并摧毁胡塞武装向沙特阿拉伯西部发射的一架无人机。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnu0154839.d.html</link>
+            <guid>5314157</guid>
+            <pubDate>Thu, 31 Dec 2026 20:45:25 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国国际开发金融公司发布关于美国主导的俄罗斯能源资产交易的情况说明书。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywu8778568.d.html</link>
-            <guid>5314001</guid>
-            <pubDate>Thu, 31 Dec 2026 14:45:01 GMT</pubDate>
+            <title><![CDATA[沙特领导的联军表示，过去几小时内拦截并摧毁了胡塞武装向利雅得发射的一枚巡航导弹和一架无人机。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4528178.d.html</link>
+            <guid>5314156</guid>
+            <pubDate>Thu, 31 Dec 2026 20:43:57 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[土耳其将于3月从国内市场借款4207亿里拉。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywu8778400.d.html</link>
-            <guid>5314000</guid>
-            <pubDate>Thu, 31 Dec 2026 14:44:50 GMT</pubDate>
+            <title><![CDATA[【泽连斯基解除扎卢日内驻英大使等职务】乌克兰总统网站12月31日发布消息说，乌总统泽连斯基当天签署命令，解除扎卢日内的乌克兰驻大不列颠及北爱尔兰联合王国特命全权大使职务和乌克兰驻国际海事组织常驻代表职务。据乌媒此前报道，扎卢日内已提交辞职申请。他的发言人奥克萨娜·托罗普称，扎卢日内在拒绝泽连斯基提出的一项“联合政治计划”后请辞。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnw0733517.d.html</link>
+            <guid>5314155</guid>
+            <pubDate>Thu, 31 Dec 2026 20:41:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【北交所12月31日受理11家企业IPO】12月31日，11家企业公开发行并上市申请获北交所受理，包括天华机器、海融医药、赢胜节能、天圣华、赛诺威盛、正恒动力、燎原装备、八达光电、斯比特、华尔科技、阳东电瓷，覆盖医药、高端装备、新能源、电子元器件等多个细分赛道。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0826753.d.html</link>
-            <guid>5313998</guid>
-            <pubDate>Thu, 31 Dec 2026 14:39:13 GMT</pubDate>
+            <title><![CDATA[伊朗外交部发言人表示，伊朗计划于未来数日在伊朗举办会议，邀请地区国家参与。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnw0728933.d.html</link>
+            <guid>5314154</guid>
+            <pubDate>Thu, 31 Dec 2026 20:30:36 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[深交所：瑞发科半导体（天津）股份有限公司创业板IPO状态变更为已受理。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0824018.d.html</link>
-            <guid>5313996</guid>
-            <pubDate>Thu, 31 Dec 2026 14:37:07 GMT</pubDate>
+            <title><![CDATA[卡塔尔埃米尔与美国总统特朗普通电话，讨论通过外交努力缓和局势、防止地区冲突扩大。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4519578.d.html</link>
+            <guid>5314153</guid>
+            <pubDate>Thu, 31 Dec 2026 20:24:12 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[伊朗外交部发言人巴加埃周四表示，伊朗打击的是对其发动袭击的来源地点，其军事打击不应被解读为对邻国的攻击。巴加埃表示，伊朗很遗憾发现自己与一些邻国陷入对抗，但伊朗进行了自卫，并称德黑兰是在行使国际法赋予的自卫权。巴加埃还否认伊朗向古巴提供无人机及其他防御性武器，称相关说法“完全不实”。他指责华盛顿违反国际法，并称2026年是试图复活殖民主义的一年。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnu0143342.d.html</link>
+            <guid>5314152</guid>
+            <pubDate>Thu, 31 Dec 2026 20:18:49 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[特朗普女婿库什纳：正与各方就进一步交换进行讨论。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4516295.d.html</link>
+            <guid>5314151</guid>
+            <pubDate>Thu, 31 Dec 2026 20:16:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[特朗普女婿库什纳：俄乌规模最大的一次囚犯交换现已完成。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnw0722027.d.html</link>
+            <guid>5314150</guid>
+            <pubDate>Thu, 31 Dec 2026 20:13:25 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[邮件显示，特朗普政府新任消费者监管机构负责人撤销了一项原计划，该计划拟裁掉该机构三分之二员工。]]></title>
+            <guid>5314149</guid>
+            <pubDate>Thu, 31 Dec 2026 20:06:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[美国联邦航空管理局（FAA）：该协议将使美国政府和FAA优先获得关键技术，用于推进美国关键基础设施的现代化。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4511227.d.html</link>
+            <guid>5314147</guid>
+            <pubDate>Thu, 31 Dec 2026 20:04:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Datadog发言人：问题已查明并修复，其他系统或客户未受影响。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4511030.d.html</link>
+            <guid>5314146</guid>
+            <pubDate>Thu, 31 Dec 2026 20:04:14 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Datadog发言人表示，由于一名员工的凭证泄露，公司已通知少数合作伙伴，涉及Datadog合作伙伴网络的部分账户受到影响。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnq8663816.d.html</link>
+            <guid>5314145</guid>
+            <pubDate>Thu, 31 Dec 2026 20:04:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[西南航空：由于机场限制，取消2026年12月28日至2027年1月4日所有往返哈瓦那的航班。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4510567.d.html</link>
+            <guid>5314144</guid>
+            <pubDate>Thu, 31 Dec 2026 20:02:49 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[美国联邦航空管理局与ASI签署协议，以推进空域系统现代化。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4510429.d.html</link>
+            <guid>5314143</guid>
+            <pubDate>Thu, 31 Dec 2026 20:02:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[韩国总统李在明表示，将解决经济两极分化问题，使增长更具包容性。]]></title>
+            <link>https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnu0136375.d.html</link>
+            <guid>5314142</guid>
+            <pubDate>Thu, 31 Dec 2026 20:02:14 GMT</pubDate>
         </item>
     </channel>
 </rss>
